@@ -1,4 +1,4 @@
-# Collection of new Features for future improvements:
+### Collection of new Features for future improvements:
 
 **for ARE / architecture**:
 * Timing information for singnals and events (centralized service ?)
