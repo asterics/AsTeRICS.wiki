@@ -121,7 +121,7 @@
 |UNI|American Sign Language (ASL) interpreting software - working with Leap Motion |http://www.motionsavvy.com/|
 |OATC Homemade AT|List of ideas for homemade AT|http://www.theoatc.org/resources/HomemadeAssistiveTechnology.asp|
 |Lipsync|sip&puff computer mouse|http://www.turningpointtechnology.com/Sx/ACT/L4.asp|
-
+|FST|Maintenance, shop & consulting for different AT hardware|http://www.fst.ch|
 ## AT-Resellers and Companies
 |Company|Location|Keywords|Link|
 |--------------|-------------|--------------|------|
