@@ -1,0 +1,1 @@
+Here you will find important documentation for developing a plugin.
