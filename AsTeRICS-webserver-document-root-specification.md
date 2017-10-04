@@ -13,13 +13,15 @@ Currently the AsTeRICS web functionality does not provide authentication and aut
 (*read, write*)
 * **ws/**: This is the base path of the websocket functionality. *(read, write)*
 * **images/**: Images needed in web pages. *(readonly)*
-* **WebACS/**: Base URL of the webbased AsTeRICS Configuration Suite [(WebACS)](https://github.com/asterics/WebACS) (*read, write*)
 * **help/**: Base URL of AsTeRICS help system, see [#45](https://github.com/asterics/AsTeRICS/issues/45). (*readonly*)
 * **componentCollections/**: Reserved for providing various component collections describing the set of plugins available on this ARE installation. (*readonly*)
 * **data/**: Reserved for providing access to the [ARE/data](https://github.com/asterics/AsTeRICS/tree/master/bin/ARE/data/) folder containing model data files, plugin config files, plugin images,... (*read, write*)
 * **models/**: Reserved for providing access to [ARE/models](https://github.com/asterics/AsTeRICS/tree/master/bin/ARE/models/). (*read, write*)
-* **modelSettings/**: Reserved for static or dynamic wizards / settings dialogs targeted for end users (users with disabilities or care takers, personal assistents, occupational therapists,...) (*readonly*)
-* **AsTeRICS-Ergo**/: Reserved for the [AsTeRICS Ergo](https://github.com/asterics/AsTeRICS-Ergo) wizard based web application. (*read, write*)
-* **CCCSD**/: Reserved for the Clinician/Consumer Custom Solution Development environment [(CCCSD)](https://github.com/asterics/CCCSD) (*read, write*)
-* **webapps**/: Reserved for other web applications. Could be used to extend web functionality by plugins or optional web applications. (*read, write*)
+* **modelSettings/**: Reserved for static or dynamically generated settings dialogs of a model targeted for end users (users with disabilities or care takers, personal assistents, occupational therapists,...) (*readonly*)
+* **webapps**/: Reserved for web applications. Could be used to extend web functionality by (optional) web applications. (*read, write*)
+* **webapps/WebACS/**: Base URL of the webbased AsTeRICS Configuration Suite [(WebACS)]
+(https://github.com/asterics/WebACS) (*read, write*)
+* **webapps/AsTeRICS-Ergo**/: Reserved for the [AsTeRICS Ergo](https://github.com/asterics/AsTeRICS-Ergo) wizard based web application. (*read, write*)
+* **webapps/CCCSD**/: Reserved for the Clinician/Consumer Custom Solution Development environment [(CCCSD)](https://github.com/asterics/CCCSD) (*read, write*)
+
 
