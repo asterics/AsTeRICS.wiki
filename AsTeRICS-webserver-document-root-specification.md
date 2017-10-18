@@ -8,11 +8,10 @@ Currently the AsTeRICS web functionality does not provide authentication and aut
 
 ## Subpath definitions
 
-* **/, /index.html**: Landing page of the webserver. This URL provides some general informations about AsTeRICS and should link to the WebACS, REST demos and model demos. Can be overridden in case of an APE project. (*readonly*)
+* **/ or /index.html**: Landing page of the webserver. This URL provides some general informations about AsTeRICS and should link to the WebACS, REST demos and model demos. Can be overridden in case of an APE project. (*readonly*)
 * **rest/**: This is the base path of the [REST interface](https://github.com/asterics/AsTeRICS/blob/master/Documentation/REST_API.pdf).
 (*read, write*)
 * **ws/**: This is the base path of the websocket functionality. *(read, write)*
-* **images/**: Images needed in web pages. *(readonly)*
 * **data/**: Reserved for providing access to the [ARE/data](https://github.com/asterics/AsTeRICS/tree/master/bin/ARE/data/) folder containing model data files, plugin config files, plugin images,... (*read, write*)
 * **models/**: Reserved for providing access to [ARE/models](https://github.com/asterics/AsTeRICS/tree/master/bin/ARE/models/). (*read, write*)
 * **modelSettings/**: Reserved for static or dynamically generated settings dialogs of a model targeted for end users (users with disabilities or care takers, personal assistents, occupational therapists,...) (*readonly*)
