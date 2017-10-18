@@ -9,7 +9,7 @@ The goal is to prevent current or future namespace collisions between AsTeRICS w
 ## Security considerations
 Currently the AsTeRICS web functionality does not provide authentication and authorization functionality. There is no support for SSL encryption through https either. These requirements are planned for future releases. The parentheses in the [Subpath definitions](https://github.com/asterics/AsTeRICS/wiki/AsTeRICS-webserver-document-root-specification/#subpath-definitions) describe permission requirements for the respective path.
 
-## Subpath definitions
+## Virtual Subpath definitions
 
 * **/ or /index.html**: Landing page of the webserver. This URL provides some general informations about AsTeRICS and should link to the WebACS, REST demos and model demos. Can be overridden in case of an APE project. (*readonly*)
 * **rest/**: This is the base path of the [REST interface](https://github.com/asterics/AsTeRICS/blob/master/Documentation/REST_API.pdf).
@@ -25,6 +25,20 @@ Currently the AsTeRICS web functionality does not provide authentication and aut
 * **webapps/AsTeRICS-Ergo**/: Reserved for the [AsTeRICS Ergo](https://github.com/asterics/AsTeRICS-Ergo) wizard based web application. (*read, write*)
 * **webapps/CCCSD**/: Reserved for the Clinician/Consumer Custom Solution Development environment [(CCCSD)](https://github.com/asterics/CCCSD) (*read, write*)
 
+## Physical folder structure
+The virtual paths are represented by the following physical folder structure on the ARE:
 
-
-
+```
+ARE
+ |-data/
+ |-models/
+ |-web/
+  |index.html
+  |-modelSettings/
+  |-help/
+   |-componentCollections/
+  |-webapps/
+   |-WebACS/
+   |-AsTeRICS-Ergo/
+```
+The subpaths _rest/_ and _ws/_ are only virtual paths needed for the REST API and websocket functionalities.
