@@ -1,3 +1,5 @@
+*Note:* Will be implemented with https://github.com/asterics/AsTeRICS/issues/163
+
 # Specification of the AsTeRICS webserver document root
 
 This specification defines the paths/subpaths of the webserver document root, which was previously located at the [ARE/data/webservice/](https://github.com/asterics/AsTeRICS/tree/master/bin/ARE/data/webservice) subfolder of an AsTeRICS installation.
