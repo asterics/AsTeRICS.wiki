@@ -1,4 +1,4 @@
-*Note:* Will be implemented with https://github.com/asterics/AsTeRICS/issues/163
+**Note:** Will be implemented with https://github.com/asterics/AsTeRICS/issues/163
 
 # Specification of the AsTeRICS webserver document root
 
