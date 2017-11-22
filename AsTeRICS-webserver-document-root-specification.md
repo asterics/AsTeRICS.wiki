@@ -21,10 +21,11 @@ Currently the AsTeRICS web functionality does not provide authentication and aut
 * **models/**: Reserved for providing access to [ARE/models](https://github.com/asterics/AsTeRICS/tree/master/bin/ARE/models/). (*read, write*)
 * **modelSettings/**: Reserved for static or dynamically generated settings dialogs of a model targeted for end users (users with disabilities or care takers, personal assistents, occupational therapists,...) (*readonly*)
 * **help/**: Base URL of the help system. Only the generic help system without contents. The content is provided through the parallel path ```../help_files/``` (*readonly*)
-* **help_files/**: Definition of content paths with files ```helpPaths-hosted.json``` and ```helpPaths-local.json``` and ARE and Plugin help files, e.g. Plugins/actuators/FS20Sender.htm or ARE/Introduction.htm, see [#45](https://github.com/asterics/AsTeRICS/issues/45)
+* **help/help_files/**: Definition of content paths with files ```helpPaths-hosted.json``` and ```helpPaths-local.json``` and ARE, C#-ACS and Plugin help files, e.g. Plugins/actuators/FS20Sender.htm or ARE/Introduction.htm, see [#45](https://github.com/asterics/AsTeRICS/issues/45)
 * **componentCollections/**: Reserved for providing various component collections describing the set of plugins available on an ARE installation. (*readonly*)
 * **webapps**/: Reserved for web applications. Could be used to extend web functionality by (optional) web applications. (*read, write*)
 * **webapps/WebACS/**: Base URL of the webbased AsTeRICS Configuration Suite [(WebACS)](https://github.com/asterics/WebACS) including help of WebACS **without plugin help files**. (*read, write*)
+* **webapps/WebACS/help/help_files/**: Definition of content paths with files ```helpPaths-hosted.json``` and ```helpPaths-local.json``` and ARE, WebACS and Plugin help files, e.g. Plugins/actuators/FS20Sender.htm or ARE/Introduction.htm, see [#45](https://github.com/asterics/AsTeRICS/issues/45)
 * **webapps/AsTeRICS-Ergo**/: Reserved for the [AsTeRICS Ergo](https://github.com/asterics/AsTeRICS-Ergo) wizard based web application. (*read, write*)
 * **webapps/CCCSD**/: Reserved for the Clinician/Consumer Custom Solution Development environment [(CCCSD)](https://github.com/asterics/CCCSD) (*read, write*)
 
