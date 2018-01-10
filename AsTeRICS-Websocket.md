@@ -1,0 +1,2 @@
+At this page, documentation will be added for the AsTeRICS websocket functionality.
+Here you can find general information about a [websocket](https://www.html5rocks.com/de/tutorials/websockets/basics/).
