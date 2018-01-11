@@ -1,4 +1,3 @@
-# License
 Originally, the AsTeRICS Runtime Environment (ARE) was licensed under GPLv3. For usage within the P4ALL/GPII project, the ARE and dedicated building blocks were relicensed a dual-licensing concept using 
 either the MIT License or the GNU General Public License version 3 with CLASSPATH exception. Nevertheless some plugins are still GPLv3. [Read the full license text here.](https://github.com/asterics/AsTeRICS/blob/master/ARE-LICENSE_MITOrGPLv3WithException.txt)
 
