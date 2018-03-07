@@ -5,9 +5,6 @@ For more information about web sockets see the following tutorials
 
 The AsTeRICS Runtime Environment (ARE) provides a websocket at ```ws://localhost:8082/ws/astericsData``` which can be used to send data from a running AsTeRICS model to a web client or vice versa. 
 
-# Web socket demo
-Please try this [web socket demo](http://asterics.github.io/AsTeRICS/webapps/startpage/index.html#submenuSolutionDemos:asterics-networkio-websocket) to see how it works. You can also clone and edit the corresponding [git repository](https://github.com/asterics/asterics-networkio-websocket).
-
 # Web socket echo example - step by step
 Sends a text message to the ARE model and echoes the sent message back to the web client.
 
@@ -140,6 +137,8 @@ DISCONNECTED
 
 In case of an error check if the ARE is running and the model with the WebSocket plugin is deployed and started.
 
+# Advanced web socket demo
+To try a more advanced web socket demo receiving signal data and visualizing it, please visit this [web socket demo](http://asterics.github.io/AsTeRICS/webapps/startpage/index.html#submenuSolutionDemos:asterics-networkio-websocket) to see how it works. You can also clone and edit the corresponding [git repository](https://github.com/asterics/asterics-networkio-websocket).
 
 
  
