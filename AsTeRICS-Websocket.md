@@ -122,6 +122,7 @@ Using a text editor, copy the following code and save it as websocket.html somew
 </html>
 ```
 
+### Resulting output
 In case of success you should see something like this:
 ```
 WebSocket Test
