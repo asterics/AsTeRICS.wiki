@@ -130,7 +130,7 @@ This examples shows how a model (XML string) can be uploaded to the ARE.
 5. Click onto ```Upload Model```
 
 # Example 3 - Change plugin property values
-This example show how to parametrize a model by overriding default property values of plugins in a model. We use the default autostart model (ARE/models/autostart.acs) of the ARE, which is deployed and started automatically upon startup. The model contains a TextDisplay plugin with id ```TextDisplay.1``` and a CellBoard plugin with id ```CellBoard.1```. With the function ```setRuntimeComponentProperties``` you can provide a JSON string with plugin property key/value pairs.
+This example show how to parametrize a model by overriding default property values of plugins in a model. We use the default autostart model (ARE/models/autostart.acs) of the ARE, which is deployed and started automatically upon startup. The model contains a [TextDisplay plugin](http://asterics.github.io/AsTeRICS/webapps/WebACS/help/index.html?plugins&actuators/TextDisplay.htm) with id ```TextDisplay.1``` and a [CellBoard plugin](http://asterics.github.io/AsTeRICS/webapps/WebACS/help/index.html?plugins&sensors/CellBoard.htm) with id ```CellBoard.1```. With the function ```setRuntimeComponentProperties``` you can provide a JSON string with plugin property key/value pairs.
 
 1. Start the ARE (ARE.exe|start.bat|start.sh)
 2. Copy and paste the following HTML/Javascript snippet into a text editor, save it as ```restapi-change-property-values.html``` somewhere on your hard drive.
@@ -209,5 +209,7 @@ This example show how to parametrize a model by overriding default property valu
 5. Not all plugin properties can be changed live, so to ensure that the changes are active stop and start the model.
 
 # Example 4 - Send data to input port
+In this example you will learn how to send data to an input port of a plugin. We will use the [Mouse plugin](http://asterics.github.io/AsTeRICS/webapps/WebACS/help/index.html?plugins&actuators/Mouse.htm) and send absolute coordinates to the input ports to change the mouse position.
+
 
 # Example 5 - Trigger plugin event
