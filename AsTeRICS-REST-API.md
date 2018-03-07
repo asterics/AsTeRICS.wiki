@@ -75,6 +75,60 @@ In this example you will learn how to stop and start the currently deployed ARE 
 
 
 # Example 2 - Model upload
+This examples shows how a model (XML string) can be uploaded to the ARE.
+
+1. Start the ARE (ARE.exe|start.bat|start.sh)
+2. Copy and paste the following HTML/Javascript snippet into a text editor, save it as ```restapi-upload-model.html``` somewhere on your hard drive.
+
+```html
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <!-- Include areCommunicator.js library and it's dependencies, you could also include jquery directly from their page. -->
+    <script src="https://cdn.rawgit.com/asterics/AsTeRICS/v3.0/ARE_RestAPIlibraries/clientExample/javascript/areCommunicator.js"></script>
+    <script type="text/javascript" src="https://cdn.rawgit.com/asterics/AsTeRICS/v3.0/ARE_RestAPIlibraries/clientExample/javascript/jquery-3.2.1.min.js"></script>
+    <script src="https://cdn.rawgit.com/asterics/AsTeRICS/v3.0/ARE_RestAPIlibraries/clientExample/javascript/JSmap.js"></script> 
+     
+    <title>REST client - Model upload</title>
+    <script type="text/javascript">
+      /* This is an example of how to use the ARE Javascipt framework for the communication
+        with the ARE Restful Services.
+        
+        The location of the server should be defined with the 'setBaseURI(<url>)' method.
+        
+        A success-callback function and an error-callback function should be passed as an argument
+        for every function.
+      */
+      setBaseURI("http://localhost:8081/rest/");
+      
+      //uploadModel
+      function UPLOAD_MODEL() {
+        var modelInXML = document.getElementById("UMmodel").value;
+        uploadModel(defaultSuccessCallback, defaultErrorCallback, modelInXML);
+      }
+      
+      //Callback functions to be called in case of success or error.
+      function defaultSuccessCallback(data, HTTPstatus) { alert("Success message: "+data); }
+      function defaultErrorCallback(HTTPstatus, AREerrorMessage) { alert("Error message: "+AREerrorMessage); }
+    </script>
+  </head>
+  <body>
+    <div id="content">
+      <h1>REST client - Model upload</h1>
+      
+      <button onclick="UPLOAD_MODEL()" title="Description: Deploys the model given as a parameter &#013;Ouput: alert"> Upload model </button>
+      <input placeholder="modelInXML" type="text" id="UMmodel"/>
+      <br/>
+    </div>
+  </body>
+</html>
+```
+
+3. Open the file in a browser.
+4. Open the following [model file](https://raw.githubusercontent.com/asterics/AsTeRICS/v3.0/bin/ARE/models/ImageDemo.acs) with a text editor and copy and paste the model xml string into the given field.
+5. Click onto ```Upload Model```
+
 
 # Example 3 - Change plugin properties
 
