@@ -129,8 +129,84 @@ This examples shows how a model (XML string) can be uploaded to the ARE.
 4. Open the following [model file](https://raw.githubusercontent.com/asterics/AsTeRICS/v3.0/bin/ARE/models/ImageDemo.acs) with a text editor and copy and paste the model xml string into the given field.
 5. Click onto ```Upload Model```
 
+# Example 3 - Change plugin property values
+This example show how to parametrize a model by overriding default property values of plugins in a model. We use the default autostart model (ARE/models/autostart.acs) of the ARE, which is deployed and started automatically upon startup. The model contains a TextDisplay plugin with id ```TextDisplay.1``` and a CellBoard plugin with id ```CellBoard.1```. With the function ```setRuntimeComponentProperties``` you can provide a JSON string with plugin property key/value pairs.
 
-# Example 3 - Change plugin properties
+1. Start the ARE (ARE.exe|start.bat|start.sh)
+2. Copy and paste the following HTML/Javascript snippet into a text editor, save it as ```restapi-change-property-values.html``` somewhere on your hard drive.
+
+```html
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <!-- Include areCommunicator.js library and it's dependencies, you could also include jquery directly from their page. -->
+    <script src="https://cdn.rawgit.com/asterics/AsTeRICS/v3.0/ARE_RestAPIlibraries/clientExample/javascript/areCommunicator.js"></script>
+    <script type="text/javascript" src="https://cdn.rawgit.com/asterics/AsTeRICS/v3.0/ARE_RestAPIlibraries/clientExample/javascript/jquery-3.2.1.min.js"></script>
+    <script src="https://cdn.rawgit.com/asterics/AsTeRICS/v3.0/ARE_RestAPIlibraries/clientExample/javascript/JSmap.js"></script> 
+     
+    <title>REST client - Change property values</title>
+    <script type="text/javascript">
+      /* This is an example of how to use the ARE Javascipt framework for the communication
+        with the ARE Restful Services.
+        
+        The location of the server should be defined with the 'setBaseURI(<url>)' method.
+        
+        A success-callback function and an error-callback function should be passed as an argument
+        for every function.
+      */
+      setBaseURI("http://localhost:8081/rest/");
+      
+      function SET_RUNTIME_COMPONENT_PROPERTIES() {
+        //The JSON object must be sent as JSON string, the keys and values must be Strings as well.
+        var propertyMap=JSON.stringify(
+        {
+          //Set the default property of the plugin with id TextDisplay.1
+          "TextDisplay.1":{
+            "default":String(document.getElementById("title").value)
+          },
+          //Change the cellText1 and cellText2 properties of the plugin with id CellBoard.1
+          "CellBoard.1":{
+            "cellText1":String(document.getElementById("cellText1").value),
+            "cellText2":String(document.getElementById("cellText2").value)
+          }
+        });      
+    
+        setRuntimeComponentProperties(
+          function (data, HTTPstatus){
+            //If the ARE could be reached and the method call was successful, the success callback is called.
+            //The variable data contains an array with key/value pairs of properties which could be set successfully.
+            //If the length of the array == 0, no property could be set successfully.            
+            if(JSON.parse(data).length == 0) {
+              var errorMsg="The property settings could not be applied.";
+              alert(errorMsg);
+            }
+            console.log('The following properties could be set: '+data);
+          }, 
+          defaultErrorCallback, propertyMap);
+      }
+      
+      //Callback functions to be called in case of success or error.
+      function defaultSuccessCallback(data, HTTPstatus) { alert("Success message: "+data); }
+      function defaultErrorCallback(HTTPstatus, AREerrorMessage) { alert("Error message: "+AREerrorMessage); }
+    </script>
+  </head>
+  <body>
+    <div id="content">
+      <h1>REST client - Change property values</h1>
+      
+      <button onclick="SET_RUNTIME_COMPONENT_PROPERTIES()" title=""> Apply Settings </button>
+      <input placeholder="Enter Title" type="text" id="title"/>
+      <input placeholder="Enter Cell Text 1" type="text" id="cellText1"/>
+      <input placeholder="Enter Cell Text 2" type="text" id="cellText2"/>
+      <br/>
+    </div>
+  </body>
+</html>
+```
+3. Open the file in a browser.
+4. Change parameter values for title, cellText1 and cellText2 and click onto ```Apply Settings```
+5. Not all plugin properties can be changed live, so to ensure that the changes are active stop and start the model.
 
 # Example 4 - Send data to input port
 
