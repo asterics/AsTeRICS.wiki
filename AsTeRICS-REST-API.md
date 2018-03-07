@@ -212,11 +212,12 @@ This example show how to parametrize a model by overriding default property valu
 In this example you will learn how to send data to an input port of a plugin. We will use the [Mouse plugin](http://asterics.github.io/AsTeRICS/webapps/WebACS/help/index.html?plugins&actuators/Mouse.htm) and send absolute coordinates to the input ports (mouseX, mouseY) to change the absolute mouse position.
 
 1. Start the ARE (ARE.exe|start.bat|start.sh)
-2. Create a model with a [Mouse plugin](http://asterics.github.io/AsTeRICS/webapps/WebACS/help/index.html?plugins&actuators/Mouse.htm) and an [EditBox plugin](http://asterics.github.io/AsTeRICS/webapps/WebACS/help/index.html?plugins&sensors/EditBox.htm), where the output port is connected to ```mouseX``` and ```mouseIn``` of the Mouse plugin (see pic below). The EditBox plugin is a workaround for the known [issue #230](https://github.com/asterics/AsTeRICS/issues/230).
+2. Open the [WebACS](http://asterics.github.io/AsTeRICS/webapps/WebACS/?areBaseURI=http://localhost:8081) and create a model with a [Mouse plugin](http://asterics.github.io/AsTeRICS/webapps/WebACS/help/index.html?plugins&actuators/Mouse.htm) and an [EditBox plugin](http://asterics.github.io/AsTeRICS/webapps/WebACS/help/index.html?plugins&sensors/EditBox.htm), where the output port is connected to ```mouseX``` and ```mouseIn``` of the Mouse plugin (see pic below). The EditBox plugin is a workaround for the known [issue #230](https://github.com/asterics/AsTeRICS/issues/230).
 
 ![Mouse plugin](https://github.com/asterics/AsTeRICS/wiki/img/Mouse/Mouse.JPG)
 
-3. Copy and paste the following HTML/Javascript snippet into a text editor, save it as ```restapi-send-data-to-input-port.html``` somewhere on your hard drive.
+3. Deploy and start the model
+4. Copy and paste the following HTML/Javascript snippet into a text editor, save it as ```restapi-send-data-to-input-port.html``` somewhere on your hard drive.
 
 ```html
 <html>
@@ -267,4 +268,54 @@ In this example you will learn how to send data to an input port of a plugin. We
 4. Open the file in a browser.
 5. Enter values for X and Y coordinate of the Mouse and press ```Apply Settings```.
 
-# Example 5 - Trigger plugin event
+# Example 5 - Trigger event listener
+In this example you will learn how to trigger an event listener of a plugin. The [Mouse plugin]((http://asterics.github.io/AsTeRICS/webapps/WebACS/help/index.html?plugins&actuators/Mouse.htm)) has event listener for triggering a mouse click (leftClick, middleClick, rightClick). The example triggers the ```rightClick``` event listener. 
+1. Start the ARE (ARE.exe|start.bat|start.sh)
+2. Open the [WebACS](http://asterics.github.io/AsTeRICS/webapps/WebACS/?areBaseURI=http://localhost:8081) and create a model with a [Mouse plugin](http://asterics.github.io/AsTeRICS/webapps/WebACS/help/index.html?plugins&actuators/Mouse.htm).
+3. Deploy and start the model
+4. Copy and paste the following HTML/Javascript snippet into a text editor, save it as ```restapi-trigger-event-listener.html``` somewhere on your hard drive.
+
+```html
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <!-- Include areCommunicator.js library and it's dependencies, you could also include jquery directly from their page. -->
+    <script src="https://cdn.rawgit.com/asterics/AsTeRICS/v3.0/ARE_RestAPIlibraries/clientExample/javascript/areCommunicator.js"></script>
+    <script type="text/javascript" src="https://cdn.rawgit.com/asterics/AsTeRICS/v3.0/ARE_RestAPIlibraries/clientExample/javascript/jquery-3.2.1.min.js"></script>
+    <script src="https://cdn.rawgit.com/asterics/AsTeRICS/v3.0/ARE_RestAPIlibraries/clientExample/javascript/JSmap.js"></script> 
+     
+    <title>REST client - Trigger event listener</title>
+    <script type="text/javascript">
+      /* This is an example of how to use the ARE Javascipt framework for the communication
+        with the ARE Restful Services.
+        
+        The location of the server should be defined with the 'setBaseURI(<url>)' method.
+        
+        A success-callback function and an error-callback function should be passed as an argument
+        for every function.
+      */
+      setBaseURI("http://localhost:8081/rest/");
+      
+      function TRIGGER_EVENT() {
+        triggerEvent(defaultSuccessCallback, defaultErrorCallback, 'Mouse.1', 'rightClick');
+      }
+      
+      //Callback functions to be called in case of success or error.
+      function defaultSuccessCallback(data, HTTPstatus) { alert("Success message: "+data); }
+      function defaultErrorCallback(HTTPstatus, AREerrorMessage) { alert("Error message: "+AREerrorMessage); }
+    </script>
+  </head>
+  <body>
+    <div id="content">
+      <h1>REST client - Trigger event listener</h1>
+      
+      <button onclick="TRIGGER_EVENT()" title=""> Generate right click </button>
+      <br/>
+    </div>
+  </body>
+</html>
+```
+
+5. Open the file in a browser.
+6. Click on the button ```Generate right click```
