@@ -10,9 +10,11 @@ The ```ARE baseURI``` is set to the location of the ARE.jar file by default, but
 * Centralized dealing with platform specific problems (```\```, ```/```, conversion between URI encoded path and file path,...)
 * Dealing with relative and absolute file paths.
 * By using URI syntax for describing the path of a resource, resources can be of different protocol types (file, http, ...)
+* Many utility methods for checking resource existence and conversion between several types (File, String, URI,...)
+* Convinience methods for fetching resource contents or storing contents, ensuring proper encoding (UTF-8) and exception handling.
 * Centralized implementation of searching strategies for resources, e.g. Search in user home directory first and if not found search in ARE installation directory. (not supported yet)
 * Configurable base URIs depending on resource type (not supported yet)
-* Many utility methods for checking resource existence and conversion between several types (File, String, URI,...)
+
 
 ## Resource types
 As part of the abstraction, class ResourceRegistry provides several resource types ([RES_TYPE enum](https://github.com/asterics/AsTeRICS/blob/master/ARE/middleware/src/main/java/eu/asterics/mw/services/ResourceRegistry.java#L482)), which are then mapped to real folders (or maybe later to http-URLs depending on the supported ARE baseURI protocols).
@@ -32,9 +34,68 @@ As of AsTeRICS 3.0, these are:
 # References
 * [Source code of class ResourceRegistry](https://github.com/asterics/AsTeRICS/blob/master/ARE/middleware/src/main/java/eu/asterics/mw/services/ResourceRegistry.java#L53)
 * [Unit tests with usage examples](https://github.com/asterics/AsTeRICS/blob/master/ARE/middleware/src/test/java/eu/asterics/mw/services/TestResourceRegistry.java)
+* [Tutorial about AsTeRICS plugin development](https://github.com/asterics/AsTeRICS/wiki/Plugin-Development)
+
+# Prerequisites for tutorial
+* [AsTeRICS 3.0 installed](https://github.com/asterics/AsTeRICS/releases/tag/v3.0)
+* Java IDE ([Eclipse](http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/neon3) recommended)
+* [Java Development Kit 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+
+# Preparation
+1. Start Eclipse
+2. Create a new Java project (```File/New/Java Project```)
+3. Add the following libraries to the build configuration (```Project/Properties/Java Build Path/Libraries```)
+
+  * ```<ARE baseURI>/asterics.ARE.jar```
+  * ```<ARE baseURI>/../APE/lib/commons-io-2.4.jar```
+  * ```<ARE baseURI>/../APE/lib/commons-codec-1.11.jar```
+
+![Build path dialog with external libraries](https://github.com/asterics/AsTeRICS/wiki/img/ResourceRegistry/BuildPath.JPG)
+
+4. Create a main class ```ResourceRegistryExamples``` and copy and paste the following template code into it
+
+```java
+import java.io.File;
+import java.io.IOException;
+import java.net.URI;
+import java.net.URISyntaxException;
+
+import eu.asterics.mw.services.ResourceRegistry;
+import eu.asterics.mw.services.ResourceRegistry.RES_TYPE;
+
+public class ResourceRegistryExamples {
+
+  public static void main(String[] args) {
+    // Don't call these two lines if you are using the class ResourceRegistry from within the ARE (plugin).
+    // setOSGIMode(false) defines that we are using it as a library.
+    ResourceRegistry.getInstance().setOSGIMode(false);
+    // setAREBaseURI(URI ...) sets the location of the ARE.jar file, which will be set automatically when used within
+    // the ARE. If you are on Linux use the respective path of <AsTeRICS snapshot>/bin/ARE
+    ResourceRegistry.getInstance().setAREBaseURI(new File("C:\\Program Files (x86)\\AsTeRICS\\ARE").toURI());
+
+    // Define variables for our examples.
+    URI myURI = null;
+    String contents = "";
+  }
+}
+```
 
 # Example 1 - Getting resource URI
+## Get model URI
+To get the URI of a model file located at ```<ARE baseURI>/models/CameraMouse.acs```, use
 
+```java
+try {
+  myURI = ResourceRegistry.getInstance().getResource("CameraMouse.acs", RES_TYPE.MODEL);
+  System.out.println("myURI: " + myURI);
+} catch (URISyntaxException e) {
+  // TODO Auto-generated catch block
+  e.printStackTrace();
+}
+```
+
+This returns a valid URI if one can be constructed. The method does not check for resource existence.
+ 
 # Example 2 - Getting resource content
 # Example 3 - Storing resource content
 
