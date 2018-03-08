@@ -10,6 +10,8 @@ _The default port number is 8081, but can be overridden in the file ```ARE/arePr
 
 In order to get a list of all available REST methods use the REST method ```http://localhost:8081/rest/restfunctions```
 
+There are client libraries facilitating the function calls for [Javascript](https://github.com/asterics/AsTeRICS/tree/v3.0/ARE_RestAPIlibraries/clientExample/javascript) and [Java](https://github.com/asterics/AsTeRICS/tree/v3.0/ARE_RestAPIlibraries/JavaLibrary).
+
 # References
 * [Complete REST API documentation](https://github.com/asterics/AsTeRICS/blob/master/Documentation/REST_API.pdf)
 * [REST API demo page](http://asterics.github.io/AsTeRICS/webapps/startpage/index.html#submenuRest)
