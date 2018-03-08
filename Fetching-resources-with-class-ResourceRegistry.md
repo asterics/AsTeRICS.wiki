@@ -82,11 +82,14 @@ public class ResourceRegistryExamples {
 
 # Example 1 - Getting resource URI
 ## Get model URI
-To get the URI of a model file located at ```<ARE baseURI>/models/CameraMouse.acs```, use
+To get the URI of a model file normally located at ```<ARE baseURI>/models/``` or a subpath of it, use
 
 ```java
 try {
   myURI = ResourceRegistry.getInstance().getResource("CameraMouse.acs", RES_TYPE.MODEL);
+  System.out.println("myURI: " + myURI);
+
+  myURI = ResourceRegistry.getInstance().getResource("grids\\eyeX_Environment\\eyeX_Environment.acs", RES_TYPE.MODEL);  
   System.out.println("myURI: " + myURI);
 } catch (URISyntaxException e) {
   // TODO Auto-generated catch block
@@ -95,6 +98,31 @@ try {
 ```
 
 This returns a valid URI if one can be constructed. The method does not check for resource existence.
+
+## Get URI of a data file
+To get the URIs of files with resource type data, use
+
+```java
+try {
+  myURI = ResourceRegistry.getInstance().getResource("pictures/slide7.jpg", RES_TYPE.DATA);  
+  System.out.println("myURI: " + myURI);
+  
+  //slashes may be \\ or / and even mixed up. The paths may contain spaces
+  myURI = ResourceRegistry.getInstance().getResource("pictures\\symbols//walk the dog.png", RES_TYPE.DATA);  
+  System.out.println("myURI: " + myURI);
+  
+  //To indicate that a data file is in a plugin-specific subpath of the data folder, use the overridden getResource method 
+  //and provide the componentTypeId
+  myURI = ResourceRegistry.getInstance().getResource("haarcascade_frontalface_alt.xml", RES_TYPE.DATA,"facetrackerLK",null);  
+  System.out.println("myURI: " + myURI);
+
+  //If you provide an absolute URI/URL it is returned as is, withou resolving it against the ARE baseURI.
+  myURI = ResourceRegistry.getInstance().getResource("https://raw.githubusercontent.com/wiki/asterics/AsTeRICS/Fetching-resources-with-class-ResourceRegistry.md", RES_TYPE.DATA);  
+  System.out.println("myURI: " + myURI);  
+} catch (URISyntaxException e) {
+  e.printStackTrace();
+}
+```
  
 # Example 2 - Getting resource content
 # Example 3 - Storing resource content
