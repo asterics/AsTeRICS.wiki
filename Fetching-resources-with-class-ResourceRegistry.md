@@ -123,7 +123,37 @@ try {
   e.printStackTrace();
 }
 ```
- 
 # Example 2 - Getting resource content
+To get the contents of a resource as a String, use
+
+```Java
+try {
+  contents = ResourceRegistry.getInstance().getResourceContentAsString("CameraMouse.acs", RES_TYPE.MODEL);
+  System.out.println(contents);
+
+  contents = ResourceRegistry.getInstance().getResourceContentAsString("https://raw.githubusercontent.com/wiki/asterics/AsTeRICS/Fetching-resources-with-class-ResourceRegistry.md", RES_TYPE.ANY);
+  System.out.println(contents);
+} catch (IOException | URISyntaxException e) {
+  // TODO Auto-generated catch block
+  e.printStackTrace();
+}
+```
+
+When reading the resource content, character encoding is guessed best effort using the class [BOMInputStream](https://commons.apache.org/proper/commons-io/javadocs/api-2.5/org/apache/commons/io/input/BOMInputStream.html), with or without ```ByteOrderMark```
+
 # Example 3 - Storing resource content
+To store contents to a resource location, use
+
+```Java
+try {
+  contents = "My new test data to save to";
+  ResourceRegistry.getInstance().storeResource(contents, "saveddata/testFile.txt", RES_TYPE.DATA);
+} catch (IOException | URISyntaxException e) {
+  e.printStackTrace();
+}
+```
+
+The method automatically creates missing directories in the path (if supported by the used protocol, e.g. file://) and ensures proper [UTF8 character encoding](https://github.com/asterics/AsTeRICS/blob/v3.0/ARE/middleware/src/main/java/eu/asterics/mw/services/ResourceRegistry.java#L94).
+
+# Example 4 - Getting a resource list
 
