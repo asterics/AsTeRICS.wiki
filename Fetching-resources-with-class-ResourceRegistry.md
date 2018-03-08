@@ -146,7 +146,7 @@ To store contents to a resource location, use
 
 ```Java
 try {
-  contents = "My new test data to save to";
+  contents = "My new test data to save.";
   ResourceRegistry.getInstance().storeResource(contents, "saveddata/testFile.txt", RES_TYPE.DATA);
 } catch (IOException | URISyntaxException e) {
   e.printStackTrace();
@@ -156,4 +156,17 @@ try {
 The method automatically creates missing directories in the path (if supported by the used protocol, e.g. file://) and ensures proper [UTF8 character encoding](https://github.com/asterics/AsTeRICS/blob/v3.0/ARE/middleware/src/main/java/eu/asterics/mw/services/ResourceRegistry.java#L94).
 
 # Example 4 - Getting a resource list
+To get a list of models or data files, use
 
+```java
+//Returns the URIs of all model resources
+List<URI> modelList=ResourceRegistry.getInstance().getModelList(false);
+
+//Returns the URIs of all data resources
+List<URI> dataList=ResourceRegistry.getInstance().getDataList(false);
+
+//If the element's type must be of String, you can convert it
+List<String> modelListAsStrings=ResourceRegistry.getInstance().toStringList(modelList);
+```
+
+The parameter of ```getModelList``` or ```getDataList``` defines, if the paths should be relative or absolute.
