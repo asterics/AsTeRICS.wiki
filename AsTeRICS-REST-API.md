@@ -1,3 +1,5 @@
+# Introduction
+
 To allow remote communication with the AsTeRICS Runtime Environment (ARE), the ARE REST API was developed. It allows manipulation of resources through a set of HTTP methods such as GET, POST, PUT and DELETE.
 Apart from the regular REST functions, an event mechanism through [Server Sent Events (SSE)](https://www.w3schools.com/html/html5_serversentevents.asp) is provided. With this mechanism, ARE can broadcast messages to anyone who subscribes and inform when an event occurs.
 The API uses HTTP status codes to declare an error in a call. Specifically, when an error occurs, the response will contain a 500 HTTP status code (Internal Server Error) with an ARE-produced error message inside the HTTP response body.
