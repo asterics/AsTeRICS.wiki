@@ -15,6 +15,7 @@ To simplify the development of such plugins and adding crossplatform support eas
 * [AsTeRICS 3.0 installed](https://github.com/asterics/AsTeRICS/releases/tag/v3.0)
 * Java IDE ([Eclipse](http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/neon3) recommended)
 * [Java Development Kit 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* Webcam or USB camera or RaspiCam
 
 # Preparation
 This tutorial demonstrates how to use the APIs for computer vision tasks in AsTeRICS. The tutorial does not show how to create an [AsTeRICS plugin](https://github.com/asterics/AsTeRICS/wiki/Plugin-Development) where the API would be used normally.
@@ -83,7 +84,29 @@ public class FaceDetectionExample implements GrabbedImageListener {
 }
 
 ```
+## Example 1 - Face detection and face rectangle
 
+The computer vision service in AsTeRICS provides convinience methods that facilitate the task of frame grabbing (```class SharedFrameGrabber```) and visualization (```SharedCanvasFrame```).
 
+### Init and Start grabbing
+1. Create a ```FrameGrabber``` instance using the method ```getFrameGrabber(...)``` which returns the default frame grabber (**Windows**: videoInput, **Linux**: FFmpeg, **Mac OSX**: OpenCV) for the platform the program is running on.
+2. Register a ```GrabbedImageListener``` which receives grabbed frames
+3. Create window for displaying video frames.
+4. Start grabbing.
 
+Copy and paste the following code into the method ```start()```:
+```java
+    //Get a frame grabber for the device with the given key (either a number e.g. 0 or a device path e.g. /dev/video0)
+    //This is dependent on the used frame grabber (e.g. FFMpeg only supports device paths)
+    FrameGrabber grabber = SharedFrameGrabber.instance.getFrameGrabber(camDeviceKey);
+    
+    //Register a listener to receive the grabbed images of type IplImage.
+    SharedFrameGrabber.instance.registerGrabbedImageListener(camDeviceKey,this);
+    
+    //Create a window which is used to display the video frame.
+    SharedCanvasFrame.instance.createCanvasFrame(canvasInstanceId, "Face Detection Example", grabber.getGamma(), new Point(100,100), new Dimension(200,200));
+    
+    //Starts grabbing in a dedicated thread and notifies all registered listeners with the IplImage frame grabbed.
+    SharedFrameGrabber.instance.startGrabbing(camDeviceKey);
+```
 
