@@ -29,7 +29,7 @@ This tutorial demonstrates how to use the APIs for computer vision tasks in AsTe
   * ```<ARE baseURI>/javacv-1.3.0-basic-windows.jar``` (on Linux/Mac OSX use ```javacv-1.3.0-basic-linux|macosx.jar```)
   * ```<ARE baseURI>/../APE/lib/commons-io-2.4.jar```
   * ```<ARE baseURI>/../APE/lib/commons-codec-1.11.jar```
-
+4. Copy the directory ```<ARE baseURI>/data/service.computervision``` to ```<projectdir>/data/```
 
 ![Build path dialog with external libraries](https://github.com/asterics/AsTeRICS/wiki/img/JavaCV/BuildPath.JPG)
 
@@ -94,7 +94,7 @@ The computer vision service in AsTeRICS provides convinience methods that facili
 3. Create window for displaying video frames.
 4. Start grabbing.
 
-Copy and paste the following code into the method ```start()```:
+Copy and paste the following code into the method ```public void start()```:
 ```java
     //Get a frame grabber for the device with the given key (either a number e.g. 0 or a device path e.g. /dev/video0)
     //This is dependent on the used frame grabber (e.g. FFMpeg only supports device paths)
@@ -109,4 +109,35 @@ Copy and paste the following code into the method ```start()```:
     //Starts grabbing in a dedicated thread and notifies all registered listeners with the IplImage frame grabbed.
     SharedFrameGrabber.instance.startGrabbing(camDeviceKey);
 ```
+### Face detection and drawing
 
+The class ```FaceDetection``` provides convinience methods for face detection using a [Haar cascade for the face](https://docs.opencv.org/2.4/modules/objdetect/doc/cascade_classification.html) and drawing with typical parameters.
+
+Copy and paste the following code into the method ```public void imageGrabbed(IplImage frame)```:
+```java
+    try {
+      //Utility method which does face detection with standard parameters.
+      CvRect faceRect = faceDetection.detectFace(frame);
+      if (faceRect != null) {
+        faceDetection.drawFaceRect(faceRect, frame);        
+      }
+      
+      //Finally show the image with added drawings
+      SharedCanvasFrame.instance.showImage(canvasInstanceId, frame);
+    } catch (Exception e) {
+      e.printStackTrace();
+    }
+```
+
+### Stop grabbing & cleanup
+Finally you must stop grabbing, deregister the ```GrabbedImageListener``` and dispose the window showing the video frame.
+
+Copy and paste the following code into the method ```public void stop()```:
+```java
+    //Stop the grabber thread.
+    SharedFrameGrabber.instance.stopGrabbing(camDeviceKey);
+    //Deregister this as listener.
+    SharedFrameGrabber.instance.deregisterGrabbedImageListener(camDeviceKey, this);
+    //Dispose the window for frame visualization. 
+    SharedCanvasFrame.instance.disposeFrame(canvasInstanceId);
+```
