@@ -8,7 +8,7 @@ To simplify the development of such plugins and adding crossplatform support eas
 
 # References
 * [Source code of class XFacetrackerLK](https://github.com/asterics/AsTeRICS/blob/v3.0/ARE/components/sensor.XfacetrackerLK/src/main/java/eu/asterics/component/sensor/XfacetrackerLK/XFacetrackerLKInstance.java)
-* [JavaCV 1.3]((https://github.com/bytedeco/javacv/tree/1.3))
+* [JavaCV 1.3](https://github.com/bytedeco/javacv/tree/1.3)
 * [computervision service](https://github.com/asterics/AsTeRICS/tree/v3.0/ARE/services/ComputerVision/src/main/java/eu/asterics/mw/computervision)
 
 # Prerequisites
