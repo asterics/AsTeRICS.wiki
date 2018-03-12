@@ -34,14 +34,15 @@ As of AsTeRICS 3.0, these are:
 # References
 * [Source code of class ResourceRegistry](https://github.com/asterics/AsTeRICS/blob/master/ARE/middleware/src/main/java/eu/asterics/mw/services/ResourceRegistry.java#L53)
 * [Unit tests with usage examples](https://github.com/asterics/AsTeRICS/blob/master/ARE/middleware/src/test/java/eu/asterics/mw/services/TestResourceRegistry.java)
-* [Tutorial about AsTeRICS plugin development](https://github.com/asterics/AsTeRICS/wiki/Plugin-Development)
 
-# Prerequisites for tutorial
+# Prerequisites
 * [AsTeRICS 3.0 installed](https://github.com/asterics/AsTeRICS/releases/tag/v3.0)
 * Java IDE ([Eclipse](http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/neon3) recommended)
 * [Java Development Kit 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
 # Preparation
+This tutorial demonstrates how to use the API of class ResourceRegistry in general. The tutorial does not show how to create an [AsTeRICS plugin](https://github.com/asterics/AsTeRICS/wiki/Plugin-Development) where the API would be used normally.
+
 1. Start Eclipse
 2. Create a new Java project (```File/New/Java Project```)
 3. Add the following libraries to the build configuration (```Project/Properties/Java Build Path/Libraries```)
