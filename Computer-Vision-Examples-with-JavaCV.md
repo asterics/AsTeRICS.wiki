@@ -141,3 +141,34 @@ Copy and paste the following code into the method ```public void stop()```:
     //Dispose the window for frame visualization. 
     SharedCanvasFrame.instance.disposeFrame(canvasInstanceId);
 ```
+
+## Example 2 - Drawing a hat on top of the face
+This example shows how to use the [drawing functions](https://docs.opencv.org/2.4/modules/core/doc/drawing_functions.html) of OpenCV to draw a hat on top of the facial position. Generally you can use both the C-API or the C++-API of OpenCV with similar syntax. Nevertheless, there are some rules of how to [convert OpenCV code to JavaCV code](https://github.com/bytedeco/javacv/wiki/Converting-OpenCV).
+You can draw a rectangle with ```cvRectangle(...)``` and draw a filled polygon with ```cvFillConvexPoly(...)```.
+
+Use the code of [Example 1](#example-1---face-detection-and-face-rectangle) and overwrite the implementation of the method ```public void imageGrabbed(...)```:
+```java
+    try {
+      //Utility method which does face detection with standard parameters.
+      CvRect faceRect = faceDetection.detectFace(frame);
+      if (faceRect != null) {
+        int x = faceRect.x(), y = faceRect.y(), w = faceRect.width(), h = faceRect.height();
+        
+        //Draw a red face rectangle with cvRectangle
+        cvRectangle(frame, cvPoint(x, y), cvPoint(x+w, y+h), CvScalar.RED, 1, CV_AA, 0);
+
+        //Draw a green hat on top of the face.
+        //To access or pass as argument the elements of a native array, 
+        //call position() before. --> position(0) refers to the first element.
+        hatPoints.position(0).x(x - w / 10).y(y - h / 10);
+        hatPoints.position(1).x(x + w * 11 / 10).y(y - h / 10);
+        hatPoints.position(2).x(x + w / 2).y(y - h / 2);
+        cvFillConvexPoly(frame, hatPoints.position(0), 3, CvScalar.GREEN, CV_AA, 0);
+      }
+
+      // Finally show the image with added drawings
+      SharedCanvasFrame.instance.showImage(canvasInstanceId, frame);
+    } catch (Exception e) {
+      e.printStackTrace();
+    }
+```
