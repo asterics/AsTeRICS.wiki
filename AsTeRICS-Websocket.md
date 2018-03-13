@@ -1,3 +1,6 @@
+# Objective
+In this tutorial you will learn how to use the AsTeRICS websocket functionality with Javascript from within a web client.
+
 # Introduction
 A web socket is defined as a two-way communication between the servers and the clients, which mean both the parties communicate and exchange data at the same time. The Websocket protocol is specified in the [RFC6455](https://tools.ietf.org/html/rfc6455) and the corresponding client-side [Websocket API](https://www.w3.org/TR/websockets/) is defined by the W3C.
 For more information about web sockets see the following tutorials
@@ -143,6 +146,9 @@ In case of an error check if the ARE is running and the model with the WebSocket
 To try a more advanced web socket demo receiving signal data and visualizing it, please visit this [web socket demo](http://asterics.github.io/AsTeRICS/webapps/startpage/index.html#submenuSolutionDemos:asterics-networkio-websocket) to see how it works. 
 You can also clone and edit the corresponding [git repository](https://github.com/asterics/asterics-networkio-websocket).
 
-
- 
-
+# References
+* [WebSocket plugin](http://asterics.github.io/AsTeRICS/webapps/WebACS/help/index.html?plugins&processors/WebSocket.htm)
+* [Mozilla - web sockets tutorial](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_client_applications)
+* [Tutorialspoint - web sockets tutorial](https://www.tutorialspoint.com/websockets/websockets_overview.htm)
+* [RFC6455](https://tools.ietf.org/html/rfc6455)
+* [Websocket API](https://www.w3.org/TR/websockets/)
