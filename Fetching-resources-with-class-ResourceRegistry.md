@@ -56,6 +56,7 @@ This tutorial demonstrates how to use the API of class ResourceRegistry in gener
 import java.io.File;
 import java.io.IOException;
 import java.net.URI;
+import java.util.List;
 import java.net.URISyntaxException;
 
 import eu.asterics.mw.services.ResourceRegistry;
