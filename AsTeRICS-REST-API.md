@@ -1,3 +1,6 @@
+# Objective
+This tutorial demonstrates how to use the AsTeRICS REST API with the Javascript library provided with AsTeRICS 3.0.
+
 # Introduction
 
 To allow remote communication with the AsTeRICS Runtime Environment (ARE), the ARE REST API was developed. It allows manipulation of resources through a set of HTTP methods such as GET, POST, PUT and DELETE.
@@ -13,10 +16,6 @@ _The default port number is 8081, but can be overridden in the file ```ARE/arePr
 In order to get a list of all available REST methods use the REST method ```http://localhost:8081/rest/restfunctions```
 
 There are client libraries facilitating the function calls for [Javascript](https://github.com/asterics/AsTeRICS/tree/v3.0/ARE_RestAPIlibraries/clientExample/javascript) and [Java](https://github.com/asterics/AsTeRICS/tree/v3.0/ARE_RestAPIlibraries/JavaLibrary).
-
-# References
-* [Complete REST API documentation](https://github.com/asterics/AsTeRICS/blob/master/Documentation/REST_API.pdf)
-* [REST API demo page](http://asterics.github.io/AsTeRICS/webapps/startpage/index.html#submenuRest)
 
 # Prerequisites
 * [AsTeRICS 3.0 installed and ARE running](https://github.com/asterics/AsTeRICS/releases/tag/v3.0)
@@ -323,3 +322,8 @@ In this example you will learn how to trigger an event listener of a plugin. The
 
 5. Open the file in a browser.
 6. Click on the button ```Generate right click```
+
+# References
+* [Complete REST API documentation](https://github.com/asterics/AsTeRICS/blob/master/Documentation/REST_API.pdf)
+* [REST API demo page](http://asterics.github.io/AsTeRICS/webapps/startpage/index.html#submenuRest)
+* [REST API client libraries](https://github.com/asterics/AsTeRICS/tree/v3.0/ARE_RestAPIlibraries/)
