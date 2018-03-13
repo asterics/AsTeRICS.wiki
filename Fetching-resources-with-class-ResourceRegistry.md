@@ -1,6 +1,7 @@
-# Introduction
-Here you will find information on how to use class ResourceRegistry, which is a central repository that must be used to fetch and store resource URIs and contents from within plugins and the whole ARE.
+# Objective
+In this tutorial you will learn how to use the class ResourceRegistry, which is a central repository that must be used to compose resource URIs and fetch and store resource contents from within plugins and the whole ARE.
 
+# Introduction
 The idea is to generically implement the fetching of resources to enable the same approach for the whole AsTeRICS framework. This way all plugins, services and other classes will be able to also support several URI schemes (e.g. file, http, jar,...). Furthermore base URIs can be reconfigured depending on platform specific or usecase specific requirements (e.g. readonly plugin respository hosted on a webserver). Currently only one file based repository URI (```ARE baseURI```) is supported. Later maybe the repository URIs could also be an http-URL and the plugin resources directly fetched from there.
 
 The ```ARE baseURI``` is set to the location of the ARE.jar file by default, but can be set to another location by the method [```public void setAREBaseURI(URI areBaseURI)```](https://github.com/asterics/AsTeRICS/blob/master/ARE/middleware/src/main/java/eu/asterics/mw/services/ResourceRegistry.java#L852) programmatically.
@@ -30,10 +31,6 @@ As of AsTeRICS 3.0, these are:
 * **TMP**: Mapped to ```<ARE baseURI>/tmp/```
 * **WEB_DOCUMENT_ROOT**: Mapped to ```<ARE baseURI>/web/```
 * **ANY**: Mapped to ```<ARE baseURI>/```
-
-# References
-* [Source code of class ResourceRegistry](https://github.com/asterics/AsTeRICS/blob/master/ARE/middleware/src/main/java/eu/asterics/mw/services/ResourceRegistry.java#L53)
-* [Unit tests with usage examples](https://github.com/asterics/AsTeRICS/blob/master/ARE/middleware/src/test/java/eu/asterics/mw/services/TestResourceRegistry.java)
 
 # Prerequisites
 * [AsTeRICS 3.0 installed](https://github.com/asterics/AsTeRICS/releases/tag/v3.0)
@@ -171,3 +168,7 @@ List<String> modelListAsStrings=ResourceRegistry.getInstance().toStringList(mode
 ```
 
 The parameter of ```getModelList``` or ```getDataList``` defines, if the paths should be relative or absolute.
+
+# References
+* [Source code of class ResourceRegistry](https://github.com/asterics/AsTeRICS/blob/master/ARE/middleware/src/main/java/eu/asterics/mw/services/ResourceRegistry.java#L53)
+* [Unit tests with usage examples](https://github.com/asterics/AsTeRICS/blob/master/ARE/middleware/src/test/java/eu/asterics/mw/services/TestResourceRegistry.java)
