@@ -1,3 +1,6 @@
+# Objective
+This tutorial demonstrates how to use the APIs for computer vision tasks in AsTeRICS. The tutorial does not show how to create an [AsTeRICS plugin](https://github.com/asterics/AsTeRICS/wiki/Plugin-Development) where the API would be used normally.
+
 # Introduction
 AsTeRICS has several computer vision plugins (e.g. [XFacetrackerLK](http://asterics.github.io/AsTeRICS/webapps/WebACS/help/index.html?plugins&sensors/XFacetrackerLK.htm) for face tracking).
 
@@ -6,11 +9,6 @@ To simplify the development of such plugins and adding crossplatform support eas
 ## JavaCV 
 [JavaCV](https://github.com/bytedeco/javacv/tree/1.3) is a Java wrapper for commonly used computer vision libraries and uses [JavaCPP technology](https://github.com/bytedeco/javacpp) for the binding of native libraries (based on JNI). [JavaCPP Presets](https://github.com/bytedeco/javacpp-presets/tree/1.3) define the respective bindings (e.g. OpenCV, FFmpeg, OpenKinect, videoInput, flandmark, ARToolkitPlus, …) that can then be used within Java.
 
-# References
-* [Source code of class XFacetrackerLK](https://github.com/asterics/AsTeRICS/blob/v3.0/ARE/components/sensor.XfacetrackerLK/src/main/java/eu/asterics/component/sensor/XfacetrackerLK/XFacetrackerLKInstance.java)
-* [JavaCV 1.3](https://github.com/bytedeco/javacv/tree/1.3)
-* [computervision service](https://github.com/asterics/AsTeRICS/tree/v3.0/ARE/services/ComputerVision/src/main/java/eu/asterics/mw/computervision)
-
 # Prerequisites
 * [AsTeRICS 3.0 installed](https://github.com/asterics/AsTeRICS/releases/tag/v3.0)
 * Java IDE ([Eclipse](http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/neon3) recommended)
@@ -18,7 +16,6 @@ To simplify the development of such plugins and adding crossplatform support eas
 * Webcam or USB camera or RaspiCam
 
 # Preparation
-This tutorial demonstrates how to use the APIs for computer vision tasks in AsTeRICS. The tutorial does not show how to create an [AsTeRICS plugin](https://github.com/asterics/AsTeRICS/wiki/Plugin-Development) where the API would be used normally.
 
 1. Start Eclipse
 2. Create a new Java project (```File/New/Java Project```)
@@ -89,7 +86,7 @@ public class FaceDetectionExample implements GrabbedImageListener {
 The computer vision service in AsTeRICS provides convinience methods that facilitate the task of frame grabbing (```class SharedFrameGrabber```) and visualization (```SharedCanvasFrame```).
 
 ### Init and Start grabbing
-1. Create a ```FrameGrabber``` instance using the method ```getFrameGrabber(...)``` which returns the default frame grabber (**Windows**: videoInput, **Linux**: FFmpeg, **Mac OSX**: OpenCV) for the platform the program is running on.
+1. Create a [```FrameGrabber```](https://github.com/bytedeco/javacv/wiki/Video-Preview-and-Video-Recording-Classes) instance, which is an abstraction of a frame grabbing functionality implemented by a computer vision library (e.g. videoInput, OpenCV). Using the method ```getFrameGrabber(...)``` returns the default frame grabber (**Windows**: videoInput, **Linux**: FFmpeg, **Mac OSX**: OpenCV) for the platform the program is running on.
 2. Register a ```GrabbedImageListener``` which receives grabbed frames
 3. Create window for displaying video frames.
 4. Start grabbing.
@@ -172,3 +169,12 @@ Use the code of [Example 1](#example-1---face-detection-and-face-rectangle) and 
       e.printStackTrace();
     }
 ```
+# References
+* [Source code of class XFacetrackerLK](https://github.com/asterics/AsTeRICS/blob/v3.0/ARE/components/sensor.XfacetrackerLK/src/main/java/eu/asterics/component/sensor/XfacetrackerLK/XFacetrackerLKInstance.java)
+* [computervision service](https://github.com/asterics/AsTeRICS/tree/v3.0/ARE/services/ComputerVision/src/main/java/eu/asterics/mw/computervision)
+* [JavaCV 1.3](https://github.com/bytedeco/javacv/tree/1.3)
+* [JavaCV 1.3 Wiki](https://github.com/bytedeco/javacv/wiki)
+* [JavaCV google group](groups.google.com/group/javacv)
+* [JavaCV examples including OpenCV Cookbook](https://github.com/bytedeco/javacv-examples)
+* [OpenCV examples for HCI (ch6, ch7): Mastering OpenCV with Practical Computer Vision Projects](https://github.com/MasteringOpenCV/code)
+
