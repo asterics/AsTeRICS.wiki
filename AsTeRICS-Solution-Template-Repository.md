@@ -80,8 +80,25 @@ The default start page will be opened, if you start the ARE and open the URL ```
 You can override these pages by simply providing your own versions in the ```custom/bin/ARE/web/webapps/startpage/``` folder of your project repository.
 It is recommended to provide the actual web application in a parallel folder (```ARE/web/webapps/<asterics-solution-name>```) named as your project folder and redirect from within ```start.html``` to ```../<asterics-solution-name>/index.html```.
 
+## Example 3 - Rename web application folder and title
+The template repository already contains a template folder for a web application. You must rename it and change the redirection to the new folder.
 
-
+1. Rename template folder (```ARE/web/webapps/asterics-solution-template```  ) to the name of your project folder.
+2. Open ```ARE/web/webapps/startpage/start.html``` and change path to redirection to the name of your project folder.
+```html
+	<meta charset='utf-8' http-equiv="refresh" content="0; URL=../<asterics-solution-name>/"/>
+```
+3. Edit ```ARE/web/webapps/<asterics-solution-name>/index.html``` and change the title and first heading (h1) to
+```html
+    <title>AsTeRICS Solution Hello World</title>
+    ...
+    <header>
+      <div class="inner">
+        <h1>AsTeRICS Solution Hello World</h1>
+      </div>
+    </header>
+``` 
+4. Save files and run project
 
 # References
 * [Complete REST API documentation](https://github.com/asterics/AsTeRICS/blob/master/Documentation/REST_API.pdf)
