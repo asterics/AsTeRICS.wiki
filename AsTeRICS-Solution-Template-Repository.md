@@ -52,60 +52,19 @@ The template repository already contains a default autostart model at ```custom/
 
 1. [Run project](#run-default-target) 
 
-# Example 2 - Model upload
-This examples shows how a model (XML string) can be uploaded to the ARE.
+For subsequent runs use the targets ```APE-copy``` and  ```run-quick``` to speed up the starting (see [Run selected targets](#run-selected-targets))
 
-1. Start the ARE (ARE.exe|start.bat|start.sh)
-2. Copy and paste the following HTML/Javascript snippet into a text editor, save it as ```restapi-upload-model.html``` somewhere on your hard drive.
+# Example 2 - Edit and test model
+To make edit and test the modifications immediately 
 
-```html
-<html>
-  <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-    <!-- Include areCommunicator.js library and it's dependencies, you could also include jquery directly from their page. -->
-    <script src="https://cdn.rawgit.com/asterics/AsTeRICS/v3.0/ARE_RestAPIlibraries/clientExample/javascript/areCommunicator.js"></script>
-    <script type="text/javascript" src="https://cdn.rawgit.com/asterics/AsTeRICS/v3.0/ARE_RestAPIlibraries/clientExample/javascript/jquery-3.2.1.min.js"></script>
-    <script src="https://cdn.rawgit.com/asterics/AsTeRICS/v3.0/ARE_RestAPIlibraries/clientExample/javascript/JSmap.js"></script> 
-     
-    <title>REST client - Model upload</title>
-    <script type="text/javascript">
-      /* This is an example of how to use the ARE Javascipt framework for the communication
-        with the ARE Restful Services.
-        
-        The location of the server should be defined with the 'setBaseURI(<url>)' method.
-        
-        A success-callback function and an error-callback function should be passed as an argument
-        for every function.
-      */
-      setBaseURI("http://localhost:8081/rest/");
-      
-      //uploadModel
-      function UPLOAD_MODEL() {
-        var modelInXML = document.getElementById("UMmodel").value;
-        uploadModel(defaultSuccessCallback, defaultErrorCallback, modelInXML);
-      }
-      
-      //Callback functions to be called in case of success or error.
-      function defaultSuccessCallback(data, HTTPstatus) { alert("Success message: "+data); }
-      function defaultErrorCallback(HTTPstatus, AREerrorMessage) { alert("Error message: "+AREerrorMessage); }
-    </script>
-  </head>
-  <body>
-    <div id="content">
-      <h1>REST client - Model upload</h1>
-      
-      <button onclick="UPLOAD_MODEL()" title="Description: Deploys the model given as a parameter &#013;Ouput: alert"> Upload model </button>
-      <input placeholder="modelInXML" type="text" id="UMmodel"/>
-      <br/>
-    </div>
-  </body>
-</html>
-```
-
-3. Open the file in a browser.
-4. Open the following [model file](https://raw.githubusercontent.com/asterics/AsTeRICS/v3.0/bin/ARE/models/ImageDemo.acs) with a text editor and copy and paste the model xml string into the given field.
-5. Click onto ```Upload Model```
+1. [Run project](#run-default-target)
+2. [Configure ACS as model editor](#configure-editor-for-model-files-acs)
+3. Double click onto model file. The ACS program should be started with the model file opened.
+4. ```Connect to ARE```
+5. Modify model
+ 1. Click onto ```TextArea.1``` and set ```caption``` to ```Hello World```
+6. Upload and run model
+7. To permanently save the modification, you **must save the file with the ACS** again, otherwise the modifications will be lost with the next run of the project.
 
 # Example 3 - Change plugin property values
 This example show how to parametrize a model by overriding default property values of plugins in a model. We use the default autostart model (ARE/models/autostart.acs) of the ARE, which is deployed and started automatically upon startup. The model contains a [TextDisplay plugin](http://asterics.github.io/AsTeRICS/webapps/WebACS/help/index.html?plugins&actuators/TextDisplay.htm) with id ```TextDisplay.1``` and a [CellBoard plugin](http://asterics.github.io/AsTeRICS/webapps/WebACS/help/index.html?plugins&sensors/CellBoard.htm) with id ```CellBoard.1```. With the function ```setRuntimeComponentProperties``` you can provide a JSON string with plugin property key/value pairs.
