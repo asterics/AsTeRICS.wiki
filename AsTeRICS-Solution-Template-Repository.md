@@ -11,7 +11,10 @@ Before starting the tutorial, have a look at the [folder structure](https://gith
 You need at least
 1. [Java Runtime Environment 8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html). 
 2. [apache ant build framework (version >= 1.9.1)](http://ant.apache.org/bindownload.cgi) **or** an IDE for Java Developers, e.g. [Eclipse](http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/neon3) (already contains ant)
-2. [AsTeRICS 3.0.1](https://github.com/asterics/AsTeRICS/releases/tag/v3.0) installed **or** a snapshot of [AsTeRICS](https://github.com/asterics/AsTeRICS) cloned to a parallel folder of the project.
+3. [AsTeRICS 3.0.1](https://github.com/asterics/AsTeRICS/releases/tag/v3.0) installed **or** a snapshot of [AsTeRICS](https://github.com/asterics/AsTeRICS) cloned to a parallel folder of the project.
+4. A copy of the template repository (see [Download / Clone template repository](#download--clone-template-repository)
+# Download / Clone template repository
+You can either [download](https://github.com/asterics/asterics-solution-template/archive/master.zip) the zipped repository or clone it with the [git client](https://git-scm.com/) of your choice to your local drive.
 
 # Eclipse project setup
 As APE uses the ant build framework, the repository can also be used with your preferred IDE. Subsequently some recommendations of how to setup Eclipse for an asterics solution repository.
@@ -28,62 +31,26 @@ Now you have an eclipse project with ant support.
 3. Check ```Use it for all `*.acs file```
 4. Click onto ```Ok```
 
+## Using ant within eclipse
 
+### Run default target 
+This is synonymous to ```ant``` on the command line:
+1. Right click onto file ```build.xml```
+2. Select ```Run As/Ant Build``` (first entry)
 
-# Example 1 - Model start/stop
-In this example you will learn how to stop and start the currently deployed ARE model.
+### Run selected targets
+1. Right click onto file ```build.xml```
+2. Select ```Run As/Ant Build``` (second entry)
+3. Click onto targets to run
+4. Select order of execution at the bottom
+5. Click onto ```Apply``` and ```Run```
 
-1. Start the ARE (ARE.exe|start.bat|start.sh)
-2. Copy and paste the following HTML/Javascript snippet into a text editor, save it as ```restapi-start_stop-model.html``` somewhere on your hard drive.
-3. Open the file in a browser.
+From now on, the selected targets are the default ones for subsequent calls.
 
-```html
-<html>
-  <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+# Example 1 - Run project
+The template repository already contains a default autostart model at ```custom/bin/ARE/models/autostart.acs```, which opens the ARE webserver startpage with the system default browser.
 
-    <!-- Include areCommunicator.js library and it's dependencies, you could also include jquery directly from their page. -->
-    <script src="https://cdn.rawgit.com/asterics/AsTeRICS/v3.0/ARE_RestAPIlibraries/clientExample/javascript/areCommunicator.js"></script>
-    <script type="text/javascript" src="https://cdn.rawgit.com/asterics/AsTeRICS/v3.0/ARE_RestAPIlibraries/clientExample/javascript/jquery-3.2.1.min.js"></script>
-    <script src="https://cdn.rawgit.com/asterics/AsTeRICS/v3.0/ARE_RestAPIlibraries/clientExample/javascript/JSmap.js"></script> 
-     
-    <title>REST client - Model stop/start</title>
-    <script type="text/javascript">
-      /* This is an example of how to use the ARE Javascipt framework for the communication
-        with the ARE Restful Services.
-        
-        The location of the server should be defined with the 'setBaseURI(<url>)' method.
-        
-        A success-callback function and an error-callback function should be passed as an argument
-        for every function.
-      */
-      setBaseURI("http://localhost:8081/rest/");
-      
-      function START_MODEL() {
-        startModel(defaultSuccessCallback, defaultErrorCallback);
-      }
-      
-      //stopModel
-      function STOP_MODEL() { 
-        stopModel(defaultSuccessCallback, defaultErrorCallback); 
-      }
-      //Callback functions to be called in case of success or error.
-      function defaultSuccessCallback(data, HTTPstatus) { alert("Success message: "+data); }
-      function defaultErrorCallback(HTTPstatus, AREerrorMessage) { alert("Error message: "+AREerrorMessage); }
-    </script>
-  </head>
-  <body>
-    <div id="content">
-      <h1>REST client - Model stop/start</h1>
-      <button onclick="START_MODEL()" title="Description: Changes the state of the deployed model to STARTED &#013;Ouput: alert"> Start model </button>
-      <br/>      
-      <button onclick="STOP_MODEL()" title="Description: Changes the state of the deployed model to STOPPED &#013;Ouput: alert"> Stop model </button>
-      <br/>
-    </div>
-  </body>
-</html>
-```
-
+1. [Run project](#run-default-target) 
 
 # Example 2 - Model upload
 This examples shows how a model (XML string) can be uploaded to the ARE.
