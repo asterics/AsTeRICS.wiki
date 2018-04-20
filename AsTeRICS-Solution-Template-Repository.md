@@ -103,11 +103,12 @@ The template repository already contains a template folder for a web application
 ## Example 4 - Model parametrization through web page
 As mentioned above, a model should be made configurable in an intuitive way, not forcing the user to edit the model in the ACS program. To achieve this you can use HTML input widgets and bind them to associated model properties. This way the value between both will be automatically synchronized during page load and model start.
 
-The folder ```ARE/web/webapps/<asterics-solution-name>/``` should be used to store all web application specific files like 
+The folder ```ARE/web/webapps/<asterics-solution-name>/``` should be used to store all web application specific files like .html files and associated model files. This way the web application folder can also be put onto a webserver online and the web application be deployed to a running ARE instance from there. 
 
-1. Save [Websocket model file](http://asterics.github.io/AsTeRICS/webapps/asterics-networkio-websocket/models/WebSocket-SignalGeneratorDemo(WLM).acs) to ```ARE/web/webapps/<asterics-solution-name>/models/```. 
-2. Edit ```ARE/web/webapps/<asterics-solution-name>/index.html``` and add the following two input widgets
+1. Save [Websocket model file](http://asterics.github.io/AsTeRICS/webapps/asterics-networkio-websocket/models/WebSocket-SignalGeneratorDemo(WLM).acs) to ```ARE/web/webapps/<asterics-solution-name>/models/```.
+2. Edit ```ARE/web/webapps/<asterics-solution-name>/index.html``` and add the following two input widgets to parametrize 
 ```html
+
 ```
 
 # References
