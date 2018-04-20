@@ -105,10 +105,21 @@ As mentioned above, a model should be made configurable in an intuitive way, not
 
 The folder ```ARE/web/webapps/<asterics-solution-name>/``` should be used to store all web application specific files like .html files and associated model files. This way the web application folder can also be put onto a webserver online and the web application be deployed to a running ARE instance from there. 
 
-1. Save [Websocket model file](http://asterics.github.io/AsTeRICS/webapps/asterics-networkio-websocket/models/WebSocket-SignalGeneratorDemo(WLM).acs) to ```ARE/web/webapps/<asterics-solution-name>/models/```.
-2. Edit ```ARE/web/webapps/<asterics-solution-name>/index.html``` and add the following two input widgets to parametrize 
+1. Save this [ButtonGrid model file](https://raw.githubusercontent.com/asterics/AsTeRICS/master/bin/ACS/models/componentTests/sensors/ButtonGrid_test.acs) to ```ARE/web/webapps/<asterics-solution-name>/models/```.
+2. Edit ```ARE/web/webapps/<asterics-solution-name>/index.html``` and add the following two input widgets to parametrize the text of button1 and the background color:
 ```html
-
+<!-- provide your input widgets here -->
+<h3>ButtonGrid parametrization</h3>
+<label for="background-color">Select background color: </label>
+<select id="background-color" data-asterics-model-binding-1='{"componentKey": "ButtonGrid.1","propertyKey": "backgroundColor"}'>
+  <option value="0">black</option>
+  <option selected="selected" value="1">blue</option>
+  <option value="2">cyan</option>
+  <option value="3">darkgrey</option>
+</select>
+<p>
+<label for="button1-text">Set text of button 1: </label>
+<input title="Button1 text" type="text" id="button1-text" placeholder="Text Button1" value="Hello World" data-asterics-model-binding-1='{"componentKey": "ButtonGrid.1","propertyKey": "buttonCaption1"}'>
 ```
 
 # References
