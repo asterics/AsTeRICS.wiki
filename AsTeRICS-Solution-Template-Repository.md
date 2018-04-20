@@ -158,5 +158,5 @@ Finally the ```Start Model``` button calls the javascript function ```applySetti
 * [AsTeRICS Solution Template Repository](https://github.com/asterics/asterics-solution-template)
 * [AsTeRICS solution examples](https://github.com/asterics?utf8=%E2%9C%93&q=topic%3Aexample&type=&language=)
 * [webAppUtils.js and modelManipulation.js API documentation](http://asterics.github.io/AsTeRICS/webapps/startpage/doc/lib-js-api/index.html)
-* [(the REST API lib)](https://github.com/asterics/AsTeRICS/tree/v3.0/ARE_RestAPIlibraries/clientExample/javascript)
+* [the REST API lib](https://github.com/asterics/AsTeRICS/tree/v3.0/ARE_RestAPIlibraries/clientExample/javascript)
 * [HTML, CSS, Javascript documentation](https://www.w3schools.com)
