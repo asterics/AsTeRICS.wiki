@@ -121,6 +121,34 @@ The folder ```ARE/web/webapps/<asterics-solution-name>/``` should be used to sto
 <label for="button1-text">Set text of button 1: </label>
 <input title="Button1 text" type="text" id="button1-text" placeholder="Text Button1" value="Hello World" data-asterics-model-binding-1='{"componentKey": "ButtonGrid.1","propertyKey": "buttonCaption1"}'>
 ```
+Note the **data-asterics-model-binding-1** attribute, it defines the binding to the plugin property of the corresponding model. So the combobox with id ```background-color``` will change the background color of the plugin instance ```ButtonGrid.1```.
+
+Also note the javascript code at the top of the file (see snippet below). 
+You must include ```jquery``` as the only third party dependency, then ```JSmap.js``` and ```areCommunicator.js``` [(the REST API lib)](https://github.com/asterics/AsTeRICS/tree/v3.0/ARE_RestAPIlibraries/clientExample/javascript). Additionally, you need ```webAppUtils.js``` and ```modelManipulation.js``` ([see API documentation](http://asterics.github.io/AsTeRICS/webapps/startpage/doc/lib-js-api/index.html)) for the automatic model binding and synchronization functionality.
+
+In the script section you only need 3 lines for initialization. The first one (```setAREBaseURI```) defines the address of the ARE. The second one defines the path to the model file which should be deployed when clicking onto ```Start model```. Finally, the third line sets the ```window.onload``` function to a function which automatically loads all property values which are defined with a model binding and updates the corresponding HTML widgets automatically.
+```html
+<!-- provided from AsTeRICS 3.0 -->
+<script type="text/javascript" src="../startpage/lib/jquery-3.2.1.min.js"></script>
+<script src="../startpage/clientExample/javascript/JSmap.js"></script>
+<script src="../startpage/clientExample/javascript/areCommunicator.js"></script>
+<!-- provided by this repository, should be part of the framework later -->
+<script src="../startpage/lib/webAppUtils.js"></script>
+<script src="../startpage/lib/modelManipulation.js"></script>
+
+<script type="text/javascript">
+	//Set the base URI of the running ARE instance.     
+	//You could also make this configurable by the user.
+	setBaseURI("http://localhost:8081/rest/");
+
+	//Define path of model file on the webserver.
+	var modelFilePathOnWebserver='webapps/asterics-gui-buttongrid/models/ButtonGrid_test.acs';
+	//Init window.onload function to automatically update all widgets with a model binding with the values of the currently deployed model.
+	window.onload=updateWidgetsFromDeployedModel;		
+</script>
+```
+
+Finally the ```Start Model``` button calls the javascript function ```applySettingsInXMLModelAndStart(modelFilePathOnWebserver)``` with a variable as parameter holding the path to the model file on the webserver hosting this page. This automatically downloads the model file from the webserver, update the plugin properties within the model file with the current values of the HTML widgets and deploys and starts the modified model.
 
 # References
 * [Complete REST API documentation](https://github.com/asterics/AsTeRICS/blob/master/Documentation/REST_API.pdf)
