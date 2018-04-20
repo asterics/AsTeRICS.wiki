@@ -150,7 +150,13 @@ In the script section you only need 3 lines for initialization. The first one (`
 
 Finally the ```Start Model``` button calls the javascript function ```applySettingsInXMLModelAndStart(modelFilePathOnWebserver)``` with a variable as parameter holding the path to the model file on the webserver hosting this page. This automatically downloads the model file from the webserver, update the plugin properties within the model file with the current values of the HTML widgets and deploys and starts the modified model.
 
+```html
+<button onclick="applySettingsInXMLModelAndStart(modelFilePathOnWebserver)" title="Description: Applies all settings and starts the model" class="button"> Start Model </button>
+```
+
 # References
-* [Complete REST API documentation](https://github.com/asterics/AsTeRICS/blob/master/Documentation/REST_API.pdf)
-* [REST API demo page](http://asterics.github.io/AsTeRICS/webapps/startpage/index.html#submenuRest)
-* [REST API client libraries](https://github.com/asterics/AsTeRICS/tree/v3.0/ARE_RestAPIlibraries/)
+* [AsTeRICS Solution Template Repository](https://github.com/asterics/asterics-solution-template)
+* [AsTeRICS solution examples](https://github.com/asterics?utf8=%E2%9C%93&q=topic%3Aexample&type=&language=)
+* [webAppUtils.js and modelManipulation.js API documentation](http://asterics.github.io/AsTeRICS/webapps/startpage/doc/lib-js-api/index.html)
+* [(the REST API lib)](https://github.com/asterics/AsTeRICS/tree/v3.0/ARE_RestAPIlibraries/clientExample/javascript)
+* [HTML, CSS, Javascript documentation](https://www.w3schools.com)
