@@ -72,7 +72,7 @@ To make edit and test the modifications immediately
 # AsTeRICS model + web application
 In many cases you want to provide a better user interface or allow the user to parametrize your asterics solution without the need to edit the model in the ACS program. As the end user or relatives of end users might not be very technically skilled, you should provide easy configuration pages with high usability. This can be very easily achieved with web technologies.
 
-The [AsTeRIS webserver document root specification](https://github.com/asterics/AsTeRICS/wiki/AsTeRICS-webserver-document-root-specification) defines the folder structure and paths on the webserver.
+The [AsTeRICS webserver document root specification](https://github.com/asterics/AsTeRICS/wiki/AsTeRICS-webserver-document-root-specification) defines the folder structure and paths on the webserver.
 The document root is set to the ```ARE/web``` sub folder and the default start page is expected at ```ARE/web/webapps/startpage```. 
 
 The default start page will be opened, if you start the ARE and open the URL ```http://localhost:8081/```. The file ```ARE/web/webapps/startpage/index.html``` contains the top and side menus and opens ```ARE/web/webapps/startpage/start.html``` as default iframe in the contens area. 
@@ -99,6 +99,16 @@ The template repository already contains a template folder for a web application
     </header>
 ``` 
 4. Save files and run project
+
+## Example 4 - Model parametrization through web page
+As mentioned above, a model should be made configurable in an intuitive way, not forcing the user to edit the model in the ACS program. To achieve this you can use HTML input widgets and bind them to associated model properties. This way the value between both will be automatically synchronized during page load and model start.
+
+The folder ```ARE/web/webapps/<asterics-solution-name>/``` should be used to store all web application specific files like 
+
+1. Save [Websocket model file](http://asterics.github.io/AsTeRICS/webapps/asterics-networkio-websocket/models/WebSocket-SignalGeneratorDemo(WLM).acs) to ```ARE/web/webapps/<asterics-solution-name>/models/```. 
+2. Edit ```ARE/web/webapps/<asterics-solution-name>/index.html``` and add the following two input widgets
+```html
+```
 
 # References
 * [Complete REST API documentation](https://github.com/asterics/AsTeRICS/blob/master/Documentation/REST_API.pdf)
