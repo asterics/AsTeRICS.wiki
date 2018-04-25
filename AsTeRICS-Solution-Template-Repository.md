@@ -9,9 +9,9 @@ Before starting the tutorial, have a look at the [folder structure](https://gith
 
 # Prerequisites
 You need at least
-1. [Java Runtime Environment 8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html). 
-2. [apache ant build framework (version >= 1.9.1)](http://ant.apache.org/bindownload.cgi) **or** an IDE for Java Developers, e.g. [Eclipse](http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/neon3) (already contains ant)
-3. [AsTeRICS 3.0.1](https://github.com/asterics/AsTeRICS/releases/tag/v3.0) installed **or** a snapshot of [AsTeRICS](https://github.com/asterics/AsTeRICS) cloned to a parallel folder of the project.
+1. [Java Development Kit 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
+2. [apache ant build framework (version >= 1.9.1)](http://ant.apache.org/bindownload.cgi) **or** an IDE for Java and Web Developers, e.g. [Eclipse](http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/neon3) (already contains ant)
+3. [AsTeRICS 3.0.1](https://github.com/asterics/AsTeRICS/releases/download/v3.0/Setup_AsTeRICS_3_0_1.exe) installed **or** a snapshot of [AsTeRICS](https://github.com/asterics/AsTeRICS) cloned to a parallel folder of the project.
 4. A copy of the template repository (see [Download / Clone template repository](#download--clone-template-repository)
 
 # Download / Clone template repository
