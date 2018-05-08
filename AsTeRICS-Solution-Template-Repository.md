@@ -58,7 +58,7 @@ The template repository already contains a default autostart model at ```custom/
 For subsequent runs use the targets ```APE-copy``` and  ```run-quick``` to speed up the starting (see [Run selected targets](#run-selected-targets))
 
 # Example 2 - Edit and test model
-To make edit and test the modifications immediately 
+To edit and test the modifications immediately 
 
 1. [Run project](#run-default-target)
 2. [Configure ACS as model editor](#configure-editor-for-model-files-acs)
@@ -80,53 +80,14 @@ The default start page will be opened, if you start the ARE and open the URL ```
 You can override these pages by simply providing your own versions in the ```custom/bin/ARE/web/webapps/startpage/``` folder of your project repository.
 It is recommended to provide the actual web application in a parallel folder (```ARE/web/webapps/<asterics-solution-name>```) named as your project folder and redirect from within ```start.html``` to ```../<asterics-solution-name>/index.html```.
 
-## Example 3 - Rename web application folder and title
-The template repository already contains a template folder for a web application. You must rename it and change the redirection to the new folder.
-
-1. Rename template folder (```ARE/web/webapps/asterics-solution-template```  ) to the name of your project folder.
-2. Open ```ARE/web/webapps/startpage/start.html``` and change path to redirection to the name of your project folder.
-```html
-	<meta charset='utf-8' http-equiv="refresh" content="0; URL=../<asterics-solution-name>/"/>
-```
-3. Edit ```ARE/web/webapps/<asterics-solution-name>/index.html``` and change the title and first heading (h1) to
-```html
-    <title>AsTeRICS Solution Hello World</title>
-    ...
-    <header>
-      <div class="inner">
-        <h1>AsTeRICS Solution Hello World</h1>
-      </div>
-    </header>
-``` 
-4. Save files and run project
-
-## Example 4 - Model parametrization through web page
+## Example 3 - Model parametrization through web page
 As mentioned above, a model should be made configurable in an intuitive way, not forcing the user to edit the model in the ACS program. To achieve this you can use HTML input widgets and bind them to associated model properties. This way the value between both will be automatically synchronized during page load and model start.
 
 The folder ```ARE/web/webapps/<asterics-solution-name>/``` should be used to store all web application specific files like .html files and associated model files. This way the web application folder can also be put onto a webserver online and the web application be deployed to a running ARE instance from there. 
 
 1. Save this [ButtonGrid model file](https://raw.githubusercontent.com/asterics/AsTeRICS/master/bin/ACS/models/componentTests/sensors/ButtonGrid_test.acs) to ```ARE/web/webapps/<asterics-solution-name>/models/```.
-2. Edit ```ARE/web/webapps/<asterics-solution-name>/index.html``` and add the following two input widgets to parametrize the text of button1 and the background color:
-```html
-<!-- provide your input widgets here -->
-<h3>ButtonGrid parametrization</h3>
-<label for="background-color">Select background color: </label>
-<select id="background-color" data-asterics-model-binding-1='{"componentKey": "ButtonGrid.1","propertyKey": "backgroundColor"}'>
-  <option value="0">black</option>
-  <option selected="selected" value="1">blue</option>
-  <option value="2">cyan</option>
-  <option value="3">darkgrey</option>
-</select>
-<p>
-<label for="button1-text">Set text of button 1: </label>
-<input title="Button1 text" type="text" id="button1-text" placeholder="Text Button1" value="Hello World" data-asterics-model-binding-1='{"componentKey": "ButtonGrid.1","propertyKey": "buttonCaption1"}'>
-```
-Note the **data-asterics-model-binding-1** attribute, it defines the binding to the plugin property of the corresponding model. So the combobox with id ```background-color``` will change the background color of the plugin instance ```ButtonGrid.1```.
+2. Edit ```ARE/web/webapps/<asterics-solution-name>/index.html``` and add/edit the following lines in the ```head``` section of the file:
 
-Also note the javascript code at the top of the file (see snippet below). 
-You must include ```jquery``` as the only third party dependency, then ```JSmap.js``` and ```areCommunicator.js``` [(the REST API lib)](https://github.com/asterics/AsTeRICS/tree/v3.0/ARE_RestAPIlibraries/clientExample/javascript). Additionally, you need ```webAppUtils.js``` and ```modelManipulation.js``` ([see API documentation](http://asterics.github.io/AsTeRICS/webapps/startpage/doc/lib-js-api/index.html)) for the automatic model binding and synchronization functionality.
-
-In the script section you only need 3 lines for initialization. The first one (```setAREBaseURI```) defines the address of the ARE. The second one defines the path to the model file which should be deployed when clicking onto ```Start model```. Finally, the third line sets the ```window.onload``` function to a function which automatically loads all property values which are defined with a model binding and updates the corresponding HTML widgets automatically.
 ```html
 <!-- provided from AsTeRICS 3.0 -->
 <script type="text/javascript" src="../startpage/lib/jquery-3.2.1.min.js"></script>
@@ -147,12 +108,53 @@ In the script section you only need 3 lines for initialization. The first one (`
 	window.onload=updateWidgetsFromDeployedModel;		
 </script>
 ```
+You must include ```jquery``` as the only third party dependency, then ```JSmap.js``` and ```areCommunicator.js``` [(the REST API lib)](https://github.com/asterics/AsTeRICS/tree/v3.0/ARE_RestAPIlibraries/clientExample/javascript). Additionally, you need ```webAppUtils.js``` and ```modelManipulation.js``` ([see API documentation](http://asterics.github.io/AsTeRICS/webapps/startpage/doc/lib-js-api/index.html)) for the automatic model binding and synchronization functionality.
 
-Finally the ```Start Model``` button calls the javascript function ```applySettingsInXMLModelAndStart(modelFilePathOnWebserver)``` with a variable as parameter holding the path to the model file on the webserver hosting this page. This automatically downloads the model file from the webserver, update the plugin properties within the model file with the current values of the HTML widgets and deploys and starts the modified model.
+In the script section you only need 3 lines for initialization. The first one (```setAREBaseURI```) defines the address of the ARE. The second one defines the path to the model file which should be deployed when clicking onto the ```Start model``` button. Finally, the third line sets the ```window.onload``` function to a function which automatically loads all property values which are defined with a model binding and updates the corresponding HTML widgets automatically.
+
+3. Add two input widgets to parametrize the text of button1 and the background color of the Buttongrid:
+```html
+<!-- provide your input widgets here -->
+<h3>ButtonGrid parametrization</h3>
+<label for="background-color">Select background color: </label>
+<select id="background-color" data-asterics-model-binding-1='{"componentKey": "ButtonGrid.1","propertyKey": "backgroundColor"}'>
+  <option value="0">black</option>
+  <option selected="selected" value="1">blue</option>
+  <option value="2">cyan</option>
+  <option value="3">darkgrey</option>
+</select>
+<p>
+<label for="button1-text">Set text of button 1: </label>
+<input title="Button1 text" type="text" id="button1-text" placeholder="Text Button1" value="Hello World" data-asterics-model-binding-1='{"componentKey": "ButtonGrid.1","propertyKey": "buttonCaption1"}'>
+```
+Note the **data-asterics-model-binding-1** attribute, it defines the binding to the plugin property of the corresponding model. So the combobox with id ```background-color``` will change the background color of the plugin instance ```ButtonGrid.1```.
+
+Finally, there is a ```Start Model``` button which calls the javascript function ```applySettingsInXMLModelAndStart(modelFilePathOnWebserver)``` with a variable as parameter holding the path to the model file on the webserver hosting this page. This automatically downloads the model file from the webserver, update the plugin properties within the model file with the current values of the HTML widgets and deploys and starts the modified model.
 
 ```html
 <button onclick="applySettingsInXMLModelAndStart(modelFilePathOnWebserver)" title="Description: Applies all settings and starts the model" class="button"> Start Model </button>
 ```
+
+
+## Example 4 - Rename web application folder and title
+The template repository already contains a template folder for a web application. You should rename it and change the redirection to the new folder.
+
+1. Rename template folder (```ARE/web/webapps/asterics-solution-template```  ) to the name of your project folder.
+2. Open ```ARE/web/webapps/startpage/start.html``` and change path to redirection to the name of your project folder.
+```html
+	<meta charset='utf-8' http-equiv="refresh" content="0; URL=../<asterics-solution-name>/"/>
+```
+3. Edit ```ARE/web/webapps/<asterics-solution-name>/index.html``` and change the title and first heading (h1) to
+```html
+    <title>AsTeRICS Solution Hello World</title>
+    ...
+    <header>
+      <div class="inner">
+        <h1>AsTeRICS Solution Hello World</h1>
+      </div>
+    </header>
+``` 
+4. Save files and run project
 
 # References
 * [AsTeRICS Solution Template Repository](https://github.com/asterics/asterics-solution-template)
