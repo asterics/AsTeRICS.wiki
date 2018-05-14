@@ -103,7 +103,7 @@ The folder ```ARE/web/webapps/<asterics-solution-name>/``` should be used to sto
 	setBaseURI("http://localhost:8081/rest/");
 
 	//Define path of model file on the webserver.
-	var modelFilePathOnWebserver='webapps/asterics-gui-buttongrid/models/ButtonGrid_test.acs';
+	var modelFilePathOnWebserver='webapps/asterics-solution-template/models/ButtonGrid_test.acs';
 	//Init window.onload function to automatically update all widgets with a model binding with the values of the currently deployed model.
 	window.onload=updateWidgetsFromDeployedModel;		
 </script>
