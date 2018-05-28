@@ -35,7 +35,7 @@ If you want use ```Eclipse```, please read the [setup and run instructions](#ecl
 # Example 2 - Edit and test model
 To edit and test the modifications immediately 
 
-1. Run project  (see [Example 1](#example-1-Run-project))
+1. Run project  (see [Example 1](#example-1---run-project))
 3. Double click onto model file. The ACS program should be started with the model file opened.
 4. ```Connect to ARE```
 5. Modify model
