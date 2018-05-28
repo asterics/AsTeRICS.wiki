@@ -14,7 +14,7 @@ You need at least
 3. [AsTeRICS 3.0.1](https://github.com/asterics/AsTeRICS/releases/download/v3.0/Setup_AsTeRICS_3_0_1.exe) installed **or** a snapshot of [AsTeRICS](https://github.com/asterics/AsTeRICS) cloned to a parallel folder of the project.
 4. A copy of the template repository (see [Download / Clone template repository](#download--clone-template-repository)
 
-You can use an IDE for Java and Web Developers, e.g. [Eclipse for Java EE developers](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/oxygen3a). See [Eclipse project setup](#eclipse-project-setup) for details.
+You can use an IDE for Java and Web Developers, e.g. [Eclipse for Java EE developers](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/oxygen3a). See [Eclipse installation and setup](#eclipse-installation-and-setup) for details.
 
 # Download / Clone template repository
 You can either clone the [template repository](https://github.com/asterics/asterics-solution-template/) or download it as a zipped file.
@@ -30,7 +30,7 @@ ant run
 
 For subsequent runs use the targets ```APE-copy``` and  ```run-quick``` to speed up the starting.
 
-If you want use ```Eclipse```, please read the [setup and run instructions](#eclipse-project-setup).
+If you want use ```Eclipse```, please read the [Eclipse installation and setup](#eclipse-installation-and-setup) instructions.
 
 # Example 2 - Edit and test model
 To edit and test the modifications immediately 
@@ -130,8 +130,12 @@ The template repository already contains a template folder for a web application
 ``` 
 4. Save files and run project
 
-# Eclipse project setup
-As APE uses the ant build framework, the repository can also be used with your preferred IDE. Subsequently some recommendations of how to setup Eclipse for an asterics solution repository.
+# Eclipse installation and setup
+As APE uses the ant build framework, the repository can also be used with your preferred IDE. Subsequently some recommendations of how to install and setup Eclipse for an asterics solution repository.
+
+1. Install [Eclipse for Java EE developers](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/oxygen3a) (Select **same bitness** as your JDK!! (x86 <-> x86 or x86_64 <-> x86_64))
+
+## Eclipse project setup
 
 1. Click on ```File/New/Project```
 2. Then click on ```Next```, uncheck ```Use default location``` and browse to your asterics solution folder.
