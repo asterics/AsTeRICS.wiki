@@ -10,58 +10,32 @@ Before starting the tutorial, have a look at the [folder structure](https://gith
 # Prerequisites
 You need at least
 1. [Java Development Kit 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
-2. [apache ant build framework (version >= 1.9.1)](http://ant.apache.org/bindownload.cgi) **or** an IDE for Java and Web Developers, e.g. [Eclipse](http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/neon3) (already contains ant)
+2. [apache ant build framework (version >= 1.9.1)](http://ant.apache.org/bindownload.cgi)
 3. [AsTeRICS 3.0.1](https://github.com/asterics/AsTeRICS/releases/download/v3.0/Setup_AsTeRICS_3_0_1.exe) installed **or** a snapshot of [AsTeRICS](https://github.com/asterics/AsTeRICS) cloned to a parallel folder of the project.
 4. A copy of the template repository (see [Download / Clone template repository](#download--clone-template-repository)
 
+You can use an IDE for Java and Web Developers, e.g. [Eclipse for Java EE developers](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/oxygen3a). See [Eclipse project setup](#eclipse-project-setup) for details.
+
 # Download / Clone template repository
-You can either [download](https://github.com/asterics/asterics-solution-template/archive/master.zip) the zipped repository or clone it with the [git client](https://git-scm.com/) of your choice to your local drive.
+You can either clone the [template repository](https://github.com/asterics/asterics-solution-template/) or download it as a zipped file.
 
 You might also want to start based on an existing [AsTeRICS solution example](https://github.com/asterics?utf8=%E2%9C%93&q=topic%3Aexample&type=&language=) by downloading or forking it, if your application is similar to one of them.
-
-# Eclipse project setup
-As APE uses the ant build framework, the repository can also be used with your preferred IDE. Subsequently some recommendations of how to setup Eclipse for an asterics solution repository.
-
-1. Click on ```File/New/Project```
-2. Then click on ```Next```, uncheck ```Use default location``` and browse to your asterics solution folder.
-3. Set a ```Project name```
-4. Click onto ```Finish```
-
-Now you have an eclipse project with ant support.
-## Configure editor for model files (.acs)
-1. Right click on model file, select ```Open with/Other```
-2. Check ```External programs``` and browse to ```C:\Program Files (x86)\AsTeRICS\ACS\ACS.bat``` (Note: **ACS.bat**)
-3. Check ```Use it for all `*.acs file```
-4. Click onto ```Ok```
-
-## Using ant within eclipse
-
-### Run default target 
-This is synonymous to ```ant``` on the command line:
-1. Right click onto file ```build.xml```
-2. Select ```Run As/Ant Build``` (first entry)
-
-### Run selected targets
-1. Right click onto file ```build.xml```
-2. Select ```Run As/Ant Build``` (second entry)
-3. Click onto targets to run
-4. Select order of execution at the bottom
-5. Click onto ```Apply``` and ```Run```
-
-From now on, the selected targets are the default ones for subsequent calls.
 
 # Example 1 - Run project
 The template repository already contains a default autostart model at ```custom/bin/ARE/models/autostart.acs```, which opens the ARE webserver startpage with the system default browser.
 
-1. [Run project](#run-default-target) 
+```cmd
+ant run
+```
 
-For subsequent runs use the targets ```APE-copy``` and  ```run-quick``` to speed up the starting (see [Run selected targets](#run-selected-targets))
+For subsequent runs use the targets ```APE-copy``` and  ```run-quick``` to speed up the starting.
+
+If you want use ```Eclipse```, please read the [setup and run instructions](#eclipse-project-setup).
 
 # Example 2 - Edit and test model
 To edit and test the modifications immediately 
 
-1. [Run project](#run-default-target)
-2. [Configure ACS as model editor](#configure-editor-for-model-files-acs)
+1. Run project  (see [Example 1](#example-1-Run-project))
 3. Double click onto model file. The ACS program should be started with the model file opened.
 4. ```Connect to ARE```
 5. Modify model
@@ -155,6 +129,37 @@ The template repository already contains a template folder for a web application
     </header>
 ``` 
 4. Save files and run project
+
+# Eclipse project setup
+As APE uses the ant build framework, the repository can also be used with your preferred IDE. Subsequently some recommendations of how to setup Eclipse for an asterics solution repository.
+
+1. Click on ```File/New/Project```
+2. Then click on ```Next```, uncheck ```Use default location``` and browse to your asterics solution folder.
+3. Set a ```Project name```
+4. Click onto ```Finish```
+
+Now you have an eclipse project with ant support.
+## Configure editor for model files (.acs)
+1. Right click on model file, select ```Open with/Other```
+2. Check ```External programs``` and browse to ```C:\Program Files (x86)\AsTeRICS\ACS\ACS.bat``` (Note: **ACS.bat**)
+3. Check ```Use it for all `*.acs file```
+4. Click onto ```Ok```
+
+## Using ant within eclipse
+
+### Run default target 
+This is synonymous to ```ant``` on the command line:
+1. Right click onto file ```build.xml```
+2. Select ```Run As/Ant Build``` (first entry)
+
+### Run selected targets
+1. Right click onto file ```build.xml```
+2. Select ```Run As/Ant Build``` (second entry)
+3. Click onto targets to run
+4. Select order of execution at the bottom
+5. Click onto ```Apply``` and ```Run```
+
+From now on, the selected targets are the default ones for subsequent calls.
 
 # References
 * [AsTeRICS Solution Template Repository](https://github.com/asterics/asterics-solution-template)
