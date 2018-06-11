@@ -10,7 +10,9 @@ Before starting the tutorial, have a look at the [folder structure](https://gith
 # Prerequisites
 You need at least
 1. [Java Development Kit 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
+  * Ensure to set ```JAVA_HOME``` to the folder where you installed the Java JDK and add the JDK bin path to the  Environment Variable ```Path```
 2. [apache ant build framework (version >= 1.9.1)](http://ant.apache.org/bindownload.cgi)
+  * Ensure to set ```ANT_HOME``` to the folder where you installed ant and add the ant bin path to the Environment Variable ```Path```
 3. [AsTeRICS 3.0.1](https://github.com/asterics/AsTeRICS/releases/download/v3.0/Setup_AsTeRICS_3_0_1.exe) installed **or** a snapshot of [AsTeRICS](https://github.com/asterics/AsTeRICS) cloned to a parallel folder of the project.
 4. A copy of the template repository (see [Download / Clone template repository](#download--clone-template-repository)
 
