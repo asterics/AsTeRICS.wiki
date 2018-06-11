@@ -61,7 +61,7 @@ As mentioned above, a model should be made configurable in an intuitive way, not
 
 The folder ```ARE/web/webapps/<asterics-solution-name>/``` should be used to store all web application specific files like .html files and associated model files. This way the web application folder can also be put onto a webserver online and the web application be deployed to a running ARE instance from there. 
 
-1. Save this [ButtonGrid model file](https://raw.githubusercontent.com/asterics/AsTeRICS/master/bin/ACS/models/componentTests/sensors/ButtonGrid_test.acs) to ```ARE/web/webapps/<asterics-solution-name>/models/```.
+1. Save this [ButtonGrid model file](https://raw.githubusercontent.com/asterics/AsTeRICS/master/bin/ARE/models/componentTests/sensors/ButtonGrid_test.acs) to ```ARE/web/webapps/<asterics-solution-name>/models/```.
 2. Edit ```ARE/web/webapps/<asterics-solution-name>/index.html``` and add/edit the following lines in the ```head``` section of the file:
 
 ```html
