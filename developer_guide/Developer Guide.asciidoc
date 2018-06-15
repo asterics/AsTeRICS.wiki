@@ -1,5 +1,6 @@
 :toc: 
 :toclevels: 1
+:note-caption: :warning:
 
 == Components
 
@@ -10,15 +11,15 @@
 
 === AsTeRICS Configuration Suite (ACS)
 
-under construction.
+NOTE: Under construction.
 
 === AsTeRICS Runtime Environment (ARE)
 
-under construction.
+NOTE: Under construction.
 
 === AsTeRICS Plugins
 
-under construction (see link:_DEV_COMP_AsTeRICS_Plugins[here]).
+NOTE: Under construction (see link:_DEV_COMP_AsTeRICS_Plugins[here]).
 
 == Coding Instructions
 
@@ -38,14 +39,14 @@ under construction (see link:_DEV_COMP_AsTeRICS_Plugins[here]).
 
 === Resource Handling
 
-under construction (see link:_DEV_API_Resource_Handling[here]).
+NOTE: Under construction (see link:_DEV_API_Resource_Handling[here]).
 // FIXME: eventually, merge `Coding Guidelines` and `Application Programming Interface (API)`.
 
 === AsTeRICS REST API
 
-under construction (see link:_DEV_API_REST[here]).
+NOTE: Under construction (see link:_DEV_API_REST[here]).
 
 === AsTeRICS Websocket
 
-under construction (see link:_DEV_API_AsTeRICS_Websocket[here]).
+NOTE: Under construction (see link:_DEV_API_AsTeRICS_Websocket[here]).
 
