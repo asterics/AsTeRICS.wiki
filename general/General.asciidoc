@@ -6,6 +6,9 @@
 AsTeRICS is partially licenced under the MIT License or the GNU General Public License version 3.
 Read more link:_Licensing[here].
 
+== Release
+
+
 == Related Projects
 
 [horizontal]
