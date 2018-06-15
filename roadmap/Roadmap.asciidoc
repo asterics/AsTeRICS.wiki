@@ -23,19 +23,19 @@
 
 == AsTeRICS
 
-icon:warning[] Under construction.
+:warning: Under construction.
 
 == Asterics Academy
 
-icon:warning[] Under construction.
+:warning: Under construction.
 
 == Prosperity4All
 
-icon:warning[] Under construction.
+:warning: Under construction.
 
 == ToRaDeS
 
-icon:warning[] Under construction.
+:warning: Under construction.
 
 == StudyATHome Internationally
 
