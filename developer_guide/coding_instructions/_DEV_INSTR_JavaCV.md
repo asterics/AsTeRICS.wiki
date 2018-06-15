@@ -28,7 +28,7 @@ To simplify the development of such plugins and adding crossplatform support eas
   * ```<ARE baseURI>/../APE/lib/commons-codec-1.11.jar```
 4. Copy the directory ```<ARE baseURI>/data/service.computervision``` to ```<projectdir>/data/```
 
-![Build path dialog with external libraries](https://github.com/asterics/AsTeRICS/wiki/img/JavaCV/BuildPath.JPG)
+![Build path dialog with external libraries](developer_guide/coding_instructions/images/BuildPath.JPG)
 
 4. Create a main class ```FaceDetectionExample``` and copy and paste the following template code into it
 

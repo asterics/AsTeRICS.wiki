@@ -18,17 +18,28 @@ under construction.
 
 === AsTeRICS Plugins
 
-under construction.
+under construction (see link:_DEV_COMP_AsTeRICS_Plugins[here]).
 
 == Coding Instructions
 
-
 === Coding Guidelines
 
-=== Coding Tutorials
+* link:_DEV_INSTR_Unit_Tests[Unit Tests]
+* link:_DEV_INSTR_AsTeRICS_Solutions[AsTeRICS Solutions]
 
+.Issue related
+* link:_DEV_INSTR_AsTeRICS_Webserver_Document_Root[AsTeRICS web server document root]
+
+=== Coding Examples
+
+* link:_DEV_INSTR_JavaCV[Computer Vision with JavaCV]
 
 == Application Programming Interface (API)
+
+=== Resource Handling
+
+under construction (see link:_DEV_API_Resource_Handling[here]).
+// FIXME: eventually, merge `Coding Guidelines` and `Application Programming Interface (API)`.
 
 === AsTeRICS REST API
 
@@ -36,5 +47,5 @@ under construction (see link:_DEV_API_REST[here]).
 
 === AsTeRICS Websocket
 
-under construction.
+under construction (see link:_DEV_API_AsTeRICS_Websocket[here]).
 

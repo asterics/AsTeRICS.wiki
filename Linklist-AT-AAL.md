@@ -1,3 +1,0 @@
-# List of links regarding AT, AAL, (Web)-Accessibility,...
-
-The list was moved to this location: https://es.technikum-wien.at/embedded_systems_public/AT_SmartHome_public/wikis/linklist_at_aal

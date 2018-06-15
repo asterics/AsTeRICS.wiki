@@ -48,7 +48,7 @@ This tutorial demonstrates how to use the API of class ResourceRegistry in gener
   * ```<ARE baseURI>/../APE/lib/commons-io-2.4.jar```
   * ```<ARE baseURI>/../APE/lib/commons-codec-1.11.jar```
 
-![Build path dialog with external libraries](https://github.com/asterics/AsTeRICS/wiki/img/ResourceRegistry/BuildPath.JPG)
+![Build path dialog with external libraries](developer_guide/api/images/BuildPath.JPG)
 
 4. Create a main class ```ResourceRegistryExamples``` and copy and paste the following template code into it
 

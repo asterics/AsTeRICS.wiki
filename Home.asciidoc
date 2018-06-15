@@ -4,7 +4,7 @@
 
 Welcome to the image:images/asterics-logo.png[width=25]sTeRICS Wiki.
 
-== Contribution
+== Contribute to Wiki!
 
 GitHub converts different _markup_ formats to HTML, so you can choose between Markdown, RST, Textfile, Asciidoc and many other formats.
 Read more about GitHub's link:https://help.github.com/articles/about-github-wikis/[Wiki] and supported link:https://github.com/github/markup[markup formats]. For enthusiasts: a thorough documentation on asciidoctor can be found link:https://asciidoctor.org/docs/user-manual/[here].
@@ -13,7 +13,7 @@ Read more about GitHub's link:https://help.github.com/articles/about-github-wiki
 Please avoid polluting the namespace displayed at link:#[`Pages`], by prefixing _markup_ documents with an underscore `&#95;`. For instance, instead of naming a created wiki file `MyWiki.md` use the underscore as prefix and name it `_MyWiki.md`. 
 
 [NOTE]
-.*Referencing Files*
+.*Referencing File Names*
 =====
-Place the file in the respective sub folders to maintain a clean directory structure. The created file can be referenced from a _global_ namespace. Don't use a relative path! For instance, place the new entry `_MyWiki.md` into a subfolder `general/topic1`. The file can now be referenced in other documents using only `_MyWiki`. More specifically, `github.com/asterics/AsTeRICS/wiki/_MyWiki`. Consequently, please consider using additional prefixes, e.g. for project related content, to avoid name collisions.
+Place the file in the respective sub folders to maintain a clean directory structure. The created file can be referenced from a _global_ namespace. Don't use a relative path! For instance, place the new entry `_GEN_MyWiki.md` into a subfolder `general/topic1`. The file can now be referenced in other documents using only `_GEN_MyWiki`. More specifically, `github.com/asterics/AsTeRICS/wiki/_GEN_MyWiki`. Consequently, please consider using additional prefixes, e.g. for project related content, to avoid name collisions.
 =====

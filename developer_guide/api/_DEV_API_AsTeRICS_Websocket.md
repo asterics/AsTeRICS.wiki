@@ -25,7 +25,7 @@ Sends a text message to the ARE model and echoes the sent message back to the we
 5. Deploy model to ARE by clicking ```Connect to ARE``` and ```Upload Model```
 6. Start model by clicking ```Start Model```
 
-![Websocket plugin with output port OutA connected to input port InA](https://github.com/asterics/AsTeRICS/wiki/img/Websocket/Websocket-echo-connection.JPG)
+![Websocket plugin with output port OutA connected to input port InA](developer_guide/api/images/Websocket-echo-connection.JPG)
 
 ## Create web page with web socket client
 Using a text editor, copy the following code and save it as websocket.html somewhere on your hard drive. Then simply open it in a browser. The page will automatically connect, send a message, display the response, and close the connection. 
