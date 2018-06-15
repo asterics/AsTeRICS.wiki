@@ -1,3 +1,6 @@
+:toc: 
+:toclevels: 1
+
 == Ideas Collection
 
 ### Collection of new Features for future improvements:
