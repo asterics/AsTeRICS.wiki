@@ -21,6 +21,22 @@
 * multi layer grouping (hierarchy of groups)
 * labelling of sub-sections of the design (documentation of functionality)
 
+== AsTeRICS
+
+icon:warning[] Under construction.
+
+== Asterics Academy
+
+icon:warning[] Under construction.
+
+== Prosperity4All
+
+icon:warning[] Under construction.
+
+== ToRaDeS
+
+icon:warning[] Under construction.
+
 == StudyATHome Internationally
 
 link:_SAHI_Personas[Personas] (users, link:_SAHI_Personas_alt[alt.]) identified for the developed applications are documented for all components collectively.
