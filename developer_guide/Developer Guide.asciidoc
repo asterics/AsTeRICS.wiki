@@ -3,7 +3,7 @@
 
 == Components
 
-== AsTeRICS Packaging Environment (APE)
+=== AsTeRICS Packaging Environment (APE)
 
 * link:https://github.com/asterics/AsTeRICS/blob/master/Documentation/Quick-Intro-APE.pdf[Quick Intro about APE]
 * link:https://github.com/asterics/AsTeRICS/tree/master/bin/APE[APE documentation]
