@@ -1,0 +1,55 @@
+:persona_size: 700
+:user_group_size: 800
+
+:imagesdir: roadmap/studyathome
+
+
+== User Groups
+
+image::images/personas/user_groups.png[width={user_group_size},align=center]
+
+=== End User
+
+==== Person with Disabilities
+
+image::images/personas/persona_disabled_person.png[width={persona_size},align=center]
+
+==== Relatives
+
+image::images/personas/persona_relatives.png[width={persona_size},align=center]
+
+==== Personal Assitant (PA)
+
+image::images/personas/persona_pa.png[width={persona_size},align=center]
+
+=== Developer
+
+==== Developer
+
+image::images/personas/persona_developer.png[width={persona_size},align=center]
+
+==== Student
+
+image::images/personas/persona_student.png[width={persona_size},align=center]
+
+==== Student (BSA)
+
+image::images/personas/persona_bsa_student.png[width={persona_size},align=center]
+
+=== Promoter
+
+==== Therapist
+
+image::images/personas/persona_therapist.png[width={persona_size},align=center]
+
+==== Consultant
+
+image::images/personas/persona_consultant.png[width={persona_size},align=center]
+
+==== Teacher
+
+image::images/personas/persona_teacher.png[width={persona_size},align=center]
+
+==== Teacher (MINT footnote:[Mathematics, Information Technology, Natural Sciences, Technology])
+
+image::images/personas/persona_tech_teacher.png[width={persona_size},align=center]

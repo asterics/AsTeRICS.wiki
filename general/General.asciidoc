@@ -1,0 +1,17 @@
+== License
+
+AsTeRICS is partially licenced under the MIT License or the GNU General Public License version 3.
+Read more link:_Licensing[here].
+
+== Related Projects
+
+[horizontal]
+2010:: link:https://embsys.technikum-wien.at/projects/asterics/index.php[AsTeRICS]
+2013:: link:https://embsys.technikum-wien.at/projects/astericsacademy/index.php[Asterics Academy]
+2014:: link:https://embsys.technikum-wien.at/projects/prosperity4all/index.php[Prosperity4All]
+2016:: link:https://embsys.technikum-wien.at/projects/torades/index.php[ToRaDeS]
+2018:: link:https://embsys.technikum-wien.at/projects/studyathome-intl/index.php[StudyATHome Internationally]
+
+== Accessiblity Technologies
+
+Links related to Assistive Technologies (AT), Ambient Assisted Living (AAL), Web Accessibility, etc. are hosted link:https://es.technikum-wien.at/embedded_systems_public/AT_SmartHome_public/wikis/linklist_at_aal[here].
