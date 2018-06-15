@@ -1,5 +1,6 @@
 :toc: 
 :toclevels: 1
+:note-caption: :warning:
 
 == Ideas Collection
 
@@ -23,19 +24,19 @@
 
 == AsTeRICS
 
-:warning: Under construction.
+NOTE: Under construction.
 
 == Asterics Academy
 
-:warning: Under construction.
+NOTE: Under construction.
 
 == Prosperity4All
 
-:warning: Under construction.
+NOTE: Under construction.
 
 == ToRaDeS
 
-:warning: Under construction.
+NOTE: Under construction.
 
 == StudyATHome Internationally
 
