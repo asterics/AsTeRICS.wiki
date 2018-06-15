@@ -217,8 +217,7 @@ In this example you will learn how to send data to an input port of a plugin. We
 1. Start the ARE (ARE.exe|start.bat|start.sh)
 2. Open the [WebACS](http://asterics.github.io/AsTeRICS/webapps/WebACS/?areBaseURI=http://localhost:8081) and create a model with a [Mouse plugin](http://asterics.github.io/AsTeRICS/webapps/WebACS/help/index.html?plugins&actuators/Mouse.htm) and an [EditBox plugin](http://asterics.github.io/AsTeRICS/webapps/WebACS/help/index.html?plugins&sensors/EditBox.htm), where the output port is connected to ```mouseX``` and ```mouseIn``` of the Mouse plugin (see pic below). The EditBox plugin is a workaround for the known [issue #230](https://github.com/asterics/AsTeRICS/issues/230).
 
-// ![Mouse plugin](https://github.com/asterics/AsTeRICS/wiki/img/Mouse/Mouse.JPG)
-image::images/Mouse.JPG[]
+![Mouse plugin](images/Mouse.JPG)
 
 3. Deploy and start the model
 4. Copy and paste the following HTML/Javascript snippet into a text editor, save it as ```restapi-send-data-to-input-port.html``` somewhere on your hard drive.
