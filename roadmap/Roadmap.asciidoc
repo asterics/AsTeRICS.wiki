@@ -21,8 +21,8 @@
 == StudyATHome Internationally
 
 link:_SAHI_Personas[Personas] (users, link:_SAHI_Personas_alt[alt.]) identified for the developed applications are documented for all components collectively.
+
 _Requirements_ derived for components developed during _StudyATHome Internationally_ can be found at the links below.
-To contribute to the _discussion_ use the link at the respective component requirement overview.
 
 .StudyATHome Internationally Components
 * link:_SAHI_Asterics_Web[AsTeRICS Web]
@@ -30,3 +30,5 @@ To contribute to the _discussion_ use the link at the respective component requi
 * link:_SAHI_Eclipse_Che[Eclipse Che ]
 * link:_SAHI_Project_Teams[Project Teams]
 * link:_SAHI_eLearning[eLearning]
+
+To contribute to the _discussion_ use the link at the respective component requirement overview.
