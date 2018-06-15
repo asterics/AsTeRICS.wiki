@@ -8,7 +8,7 @@ A list of solutions created so far is listed below.
 
 .Demo Application/Repository
 * link:http://asterics.github.io/AsTeRICS/webapps/startpage/#submenuSolutionDemos:asterics-camerainput-cameramouse[AsTeRICS Camera Mouse] (link:https://github.com/asterics/asterics-camerainput-cameramouse[view] at GitHub)
-* link:http://asterics.github.io/AsTeRICS/webapps/asterics-smarthome-knx/[AsTeRICS KNX Demo] ( link:https://github.com/asterics/asterics-smarthome-knx[view] at GitHub)
+* link:http://asterics.github.io/AsTeRICS/webapps/asterics-smarthome-knx/[AsTeRICS KNX Demo] (link:https://github.com/asterics/asterics-smarthome-knx[view] at GitHub)
 * link:http://asterics.github.io/AsTeRICS/webapps/asterics-microcontroller-arduino/[AsTeRICS Arduino Microcontroller Demo] (link:https://github.com/asterics/asterics-microcontroller-arduino[view] at GitHub)
 
 
