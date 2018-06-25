@@ -1,3 +1,5 @@
+image::images/asterics-name-logo.jpg[width=200]
+
 link:Home[Home] +
 link:General[General] +
 link:Developer_Guide[Developer Guide] +
