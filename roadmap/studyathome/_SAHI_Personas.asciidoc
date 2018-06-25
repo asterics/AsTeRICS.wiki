@@ -1,55 +1,45 @@
 :persona_size: 700
 :user_group_size: 800
-
-:imagesdir: roadmap/studyathome
+:toc: 
+:toclevels: 2
+// :imagesdir: roadmap/studyathome
 
 
 == User Groups
-
-image::images/personas/user_groups.png[width={user_group_size},align=center]
+image::images/personas/build/user_groups.png[width={user_group_size},align=center]
 
 === End User
 
 ==== Person with Disabilities
-
-image::images/personas/persona_disabled_person.png[width={persona_size},align=center]
+image::images/personas/build/persona_person_w_disabilities.png[width={persona_size},align=left]
 
 ==== Relatives
-
-image::images/personas/persona_relatives.png[width={persona_size},align=center]
+image::images/personas/build/persona_relatives.png[width={persona_size},align=left]
 
 ==== Personal Assitant (PA)
-
-image::images/personas/persona_pa.png[width={persona_size},align=center]
+image::images/personas/build/persona_personal_assistant.png[width={persona_size},align=left] 
 
 === Developer
 
 ==== Developer
-
-image::images/personas/persona_developer.png[width={persona_size},align=center]
+image::images/personas/build/persona_developer.png[width={persona_size},align=left]
 
 ==== Student
-
-image::images/personas/persona_student.png[width={persona_size},align=center]
+image::images/personas/build/persona_student.png[width={persona_size},align=left]
 
 ==== Student (BSA)
-
-image::images/personas/persona_bsa_student.png[width={persona_size},align=center]
+image::images/personas/build/persona_student_bsa.png[width={persona_size},align=left]
 
 === Promoter
 
 ==== Therapist
-
-image::images/personas/persona_therapist.png[width={persona_size},align=center]
+image::images/personas/build/persona_therapist.png[width={persona_size},align=left]
 
 ==== Consultant
-
-image::images/personas/persona_consultant.png[width={persona_size},align=center]
+image::images/personas/build/persona_consultant.png[width={persona_size},align=left]
 
 ==== Teacher
-
-image::images/personas/persona_teacher.png[width={persona_size},align=center]
+image::images/personas/build/persona_teacher.png[width={persona_size},align=left]
 
 ==== Teacher (MINT footnote:[Mathematics, Information Technology, Natural Sciences, Technology])
-
-image::images/personas/persona_tech_teacher.png[width={persona_size},align=center]
+image::images/personas/build/persona_teacher_mint.png[width={persona_size},align=left]

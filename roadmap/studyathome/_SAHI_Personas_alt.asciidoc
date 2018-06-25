@@ -1,5 +1,40 @@
 :persona_size: 1400
-:image_copyright: Image Source: 2018 &copy;, Shutterstock
+:image_copyright: Image Source: 2018 &copy;, Pexels GmbH
+:toc: 
+:toclevels: 2
+
+== Roles
+
+|===
+| User/Skills | Programming | Disabilities | Engineering | AT
+
+| Person w. Disablities | - | xxx | x | xx
+| Relatives | x | x | xx | x
+| Therapist | - | xxxxx | x | xxxx
+| Student | xx | - | xxxx | -
+| Student (BSA) | xxx | xx | xxxx | xxx
+| Developer | xxxxx | - | xxx | x
+| Personal Assitant (PA) | - | xxx | x | xxx
+| Consultant | - | xxxx | xxx | xxxxx
+| Lecturer | x | - | xxx | x
+| Lecturer (MINT) | x | - | xxxxx | x
+
+|===
+
+
+/////
+| Relatives | x | x | xx | x
+| Therapist | - | xxxxx | x | xxxx
+| Student | xx | - | xxxx | -
+| Student (BSA) | xxx | xx | xxxx | xxx
+| Developer | xxxxx | - | xxx | x
+| Personal Assitant (PA) | - | xxx | x | xxx
+| Consultant | - | xxxx | xxx | xxxxx
+| Lecturer | x | - | xxxxx | x
+| Lecturer (MINT) | x | - | xxxxx | x
+/////
+
+
 
 == User Groups
 
@@ -32,8 +67,8 @@ a|
 |===
 | Picture & Name | Details | Goal
 
-a| image::https://image.ibb.co/mU58fJ/image.png[width={persona_size}]
-{image_copyright}
+a| image::images/personas/end_user/person_w_disabilities/portrait.jpg[width={persona_size}]
+Image Source: 2018 &copy;, Shutterstock
 
 .2+| ... hat Muskeldystrophie und sitzt seit der Kindheit in einem Rollstuhl.
 Kann Beine und Arme nicht bewegen. 
@@ -53,7 +88,7 @@ Möchte Musik machen.
 |===
 | Picture & Name | Details | Goal
 
-a| image::https://image.ibb.co/ibeWZd/image.png[width={persona_size}]
+a| image::images/personas/end_user/relatives/portrait.jpg[width={persona_size}]
 {image_copyright}
 
 .2+| ... steht in einem Naheverhältnis zu einer Person mit Behinderung (Mama,...). 
@@ -73,7 +108,7 @@ Möchte kostengünstige AT-Lösungen einfach finden, ausprobieren und einrichten
 |===
 | Picture & Name | Details | Goal
 
-a| image::https://preview.ibb.co/mvms7y/image.png[width={persona_size}]
+a| image::images/personas/end_user/personal_assistant/portrait.jpg[width={persona_size}]
 {image_copyright}
 
 .2+| ... absolviert ein Studium und arbeitet nebenbei als PA. 
@@ -94,7 +129,7 @@ Hat ein Grundverständnis von AT aus der Praxis, weiss wie er die Unterstützung
 |===
 | Picture & Name | Details | Goal
 
-a| image::https://image.ibb.co/dvqVud/image.png[width={persona_size}]
+a| image::images/personas/developer/developer/portrait.jpg[width={persona_size}]
 {image_copyright}
 
 .2+| ... schreibt für ihr Leben gerne Programme. Besonders wichtig ist ihr, ihre Arbeit auch anderen zur Verfügung zu stellen, damit diese ihre Software anpassen, erweitern und verbessern können.
@@ -112,7 +147,7 @@ Eine (große) Entwicklercommunity hilft ihr bei aktuellen Problemen und Ratschl�
 |===
 | Picture & Name | Details | Goal
 
-a| image::https://image.ibb.co/k4sAud/image.png[width={persona_size}]
+a| image::images/personas/developer/student/portrait.jpg[width={persona_size}]
 {image_copyright}
 
 .2+| ... ist interessiert an Technik und hat halbwegs passable Programmierkenntnisse. Wissen im AT Bereich ist nicht vorhanden. Auch punkto Behinderungen ist kaum Wissen vorhanden.
@@ -129,7 +164,7 @@ a| image::https://image.ibb.co/k4sAud/image.png[width={persona_size}]
 |===
 | Picture & Name | Details | Goal
 
-a| image::https://image.ibb.co/fzn4LJ/image.png[width={persona_size}]
+a| image::images/personas/developer/student_bsa/portrait.jpg[width={persona_size}]
 {image_copyright}
 
 .2+| ... ist interessiert an Technik und hat halbwegs passable Programmierkenntnisse. 
@@ -149,7 +184,7 @@ Hat im Studium ersten Eindrücke von AT und Behinderungen bekommen.
 |===
 | Picture & Name | Details | Goal
 
-a| image::https://image.ibb.co/iWf27y/image.png[width={persona_size}]
+a| image::images/personas/promoter/therapist/portrait.jpg[width={persona_size}]
 {image_copyright}
 
 .2+| ... arbeitet gerne mit Menschen und möchte ihnen helfen; arbeitet in einem Ambulatorium/Krankenhaus oder selbständig.
@@ -166,7 +201,7 @@ a| image::https://image.ibb.co/iWf27y/image.png[width={persona_size}]
 |===
 | Picture & Name | Details | Goal
 
-a| image::https://image.ibb.co/dkT0ud/image.png[width={persona_size}]
+a| image::images/personas/promoter/consultant/portrait.jpg[width={persona_size}]
 Image Source: Home Improvement Wiki - Fandom
 
 .2+| ... ist Berater für AT Technologien. In seiner Freizeit ist er oft und gerne in der Natur und genießt lange Wanderungen und Spaziergänge in der Dämmerung.
@@ -184,7 +219,7 @@ Besonders Augenmerk legt Tim auf günstige Produkte, die es auch seinen Kunden, 
 |===
 | Picture & Name | Details | Goal
 
-a| image::https://image.ibb.co/bRrjny/image.png[width={persona_size}]
+a| image::images/personas/promoter/teacher/portrait.jpg[width={persona_size}]
 {image_copyright}
 
 .2+| ... unterrichtet nicht technische Fächer, hat aber dennoch ein bisschen Ahnung von Technik. 
@@ -203,7 +238,7 @@ Je nach Studienrichtung kann die Thematik auch in die jeweilige LV eingebaut wer
 |===
 | Picture & Name | Details | Goal
 
-a| image::https://image.ibb.co/hmDQud/image.png[width={persona_size}]
+a| image::images/personas/promoter/teacher_mint/portrait.jpg[width={persona_size}]
 {image_copyright}
 
 .2+| ... unterrichtet technische Fächer, hat hervorragende Mathematik Kenntnisse und kann ein bisschen Programmieren (zumindest ein Hello World) Wissen im Bereich AT und Behinderungen kaum bis gar nicht vorhanden.
