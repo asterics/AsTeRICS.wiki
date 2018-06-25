@@ -1,5 +1,5 @@
 :toc: 
-:toclevels: 1
+:toclevels: 2
 :note-caption: :warning:
 
 == Components
@@ -19,34 +19,53 @@ NOTE: Under construction.
 
 === AsTeRICS Plugins
 
-NOTE: Under construction (see link:_DEV_COMP_AsTeRICS_Plugins[here]).
+NOTE: Under construction (see link:AsTeRICS_Plugins[here]).
 
 == Coding Instructions
 
 === Coding Guidelines
 
-* link:_DEV_INSTR_Unit_Tests[Unit Tests]
-* link:_DEV_INSTR_AsTeRICS_Solutions[AsTeRICS Solutions]
+* link:Unit_Tests[Unit Tests]
+* link:AsTeRICS_Solutions[AsTeRICS Solutions]
++
+Demonstration of AsTeRICS applications are provided in several separate repositories and websites, respecitively.
+A list of solutions created so far is listed below.
 
-.Issue related
-* link:_DEV_INSTR_AsTeRICS_Webserver_Document_Root[AsTeRICS web server document root]
++
+*Solution Template* +
+An AsTeRICS solution template is provided too.
+You can download or fork the repository link:https://github.com/asterics/asterics-solution-template[here], at GitHub.
+
++
+It contains an AsTeRICS based solution using the _AsTeRICS Packaging Environment_ (APE) template folder structure.
+Instructions and examples are described in the README in the solution template repository.
+
++
+.*Demo Application/Repository*
+** link:http://asterics.github.io/AsTeRICS/webapps/startpage/#submenuSolutionDemos:asterics-camerainput-cameramouse[AsTeRICS Camera Mouse] (link:https://github.com/asterics/asterics-camerainput-cameramouse[view] at GitHub)
+** link:http://asterics.github.io/AsTeRICS/webapps/asterics-smarthome-knx/[AsTeRICS KNX Demo] (link:https://github.com/asterics/asterics-smarthome-knx[view] at GitHub)
+** link:http://asterics.github.io/AsTeRICS/webapps/asterics-microcontroller-arduino/[AsTeRICS Arduino Microcontroller Demo] (link:https://github.com/asterics/asterics-microcontroller-arduino[view] at GitHub)
+
+
+
+.*Issue related*
+* link:AsTeRICS_Webserver_Document_Root[AsTeRICS web server document root]
 
 === Coding Examples
 
-* link:_DEV_INSTR_JavaCV[Computer Vision with JavaCV]
+* link:JavaCV[Computer Vision with JavaCV]
 
 == Application Programming Interface (API)
 
 === Resource Handling
 
-NOTE: Under construction (see link:_DEV_API_Resource_Handling[here]).
+NOTE: Under construction (see link:Resource_Handling_(api)[here]).
 // FIXME: eventually, merge `Coding Guidelines` and `Application Programming Interface (API)`.
 
 === AsTeRICS REST API
 
-NOTE: Under construction (see link:_DEV_API_REST[here]).
+NOTE: Under construction (see link:REST_(api)[here]).
 
 === AsTeRICS Websocket
 
-NOTE: Under construction (see link:_DEV_API_AsTeRICS_Websocket[here]).
-
+NOTE: Under construction (see link:AsTeRICS_Websocket_(api)[here]).

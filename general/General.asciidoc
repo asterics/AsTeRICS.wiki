@@ -4,11 +4,11 @@
 == License
 
 AsTeRICS is partially licenced under the MIT License or the GNU General Public License version 3.
-Read more link:_GEN_Licensing[here].
+Read more link:Licensing[here].
 
 == Release
 
-link:_GEN_Release[Read] how to build an AsTeRICS installation executable for a new release.
+link:Release[Read] how to build an AsTeRICS installation executable for a new release.
 
 == Related Projects
 

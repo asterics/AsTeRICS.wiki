@@ -4,19 +4,26 @@
 
 == Ideas Collection
 
-### Collection of new Features for future improvements:
+=== Collection of new Features for future improvements:
 
-**for ARE / architecture**:
+*for ARE / architecture*:
 
 * Timing information for singnals and events (centralized service ?)
 * Structured / complex data types for channels (arrays / media streams ?)
 * accessibility of property values via ASAPI
 * more flexibily for ports (add ports on demand)
-* Thread safety: Ensure that a plugin developer does not have to consider thread synchronisation explicitly: Ensure thread synchronisation between dataReceived/eventReceived/setRuntimeProperty/start/stop,....
-* ARE Properties/Model properties should be usable within Model property values. This way "environment variables" could be defined on one place and used on many others. e.g. Default_Camera_To_Use
-* Testframework for plugins: Write plugin that uses JUnit test cases and is connected to other plugins (inputs/outputs, events,...). The test cases should be able to be scripted. A test runner should automatically run all test cases and generate a protocol.
+* Thread safety: Ensure that a plugin developer does not have to consider thread 
+  synchronisation explicitly: Ensure thread synchronisation between 
+  `dataReceived`/`eventReceived`/`setRuntimeProperty`/`start`/`stop`,...
+* ARE Properties/Model properties should be usable within Model property values. 
+  This way "environment variables" could be defined on one place and used on many
+  others. e.g. `Default_Camera_To_Use`
+* Testframework for plugins: Write plugin that uses JUnit test cases and is connected
+  to other plugins (inputs/outputs, events,...).
+  The test cases should be able to be scripted.
+  A test runner should automatically run all test cases and generate a protocol.
 
-**for ACS/editor**
+*for ACS/editor*
 
 * labelling for events (alias names)
 * multi layer grouping (hierarchy of groups)
@@ -46,9 +53,9 @@ _Requirements_ derived for components developed during _StudyATHome Internationa
 
 .StudyATHome Internationally Components
 * link:AsTeRICS_Web_(study)[AsTeRICS Web]
-* link:_SAHI_WebACS[WebACS]
-* link:_SAHI_Eclipse_Che[Eclipse Che ]
-* link:_SAHI_Project_Teams[Project Teams]
-* link:_SAHI_eLearning[eLearning]
+* link:WebACS_(study)[WebACS]
+* link:Eclipse_Che_(study)[Eclipse Che]
+* link:Project_Teams_(study)[Project Teams]
+* link:eLearning[eLearning]
 
 To contribute to the _discussion_ use the link at the respective component requirement overview.
