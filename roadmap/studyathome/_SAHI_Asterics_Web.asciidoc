@@ -4,6 +4,7 @@
 :copyright_pexel: Image Source: 2018 &copy;, Pexels GmbH
 :copyright_shutterstock: Image Source: 2018 &copy;, Shutterstock
 :note-caption: :warning:
+:imagesdir: roadmap/studyathome
 
 [NOTE]
 =====

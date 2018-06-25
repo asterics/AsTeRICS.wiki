@@ -2,6 +2,7 @@
 :image_copyright: Image Source: 2018 &copy;, Pexels GmbH
 :toc: 
 :toclevels: 2
+:imagesdir: roadmap/studyathome
 
 == Roles
 

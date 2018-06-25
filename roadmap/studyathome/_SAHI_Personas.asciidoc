@@ -2,7 +2,7 @@
 :user_group_size: 800
 :toc: 
 :toclevels: 2
-// :imagesdir: roadmap/studyathome
+:imagesdir: roadmap/studyathome
 
 
 == User Groups
