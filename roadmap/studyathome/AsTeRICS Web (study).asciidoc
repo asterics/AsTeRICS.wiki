@@ -4,7 +4,7 @@
 :copyright_pexel: Image Source: 2018 &copy;, Pexels GmbH
 :copyright_shutterstock: Image Source: 2018 &copy;, Shutterstock
 :note-caption: :warning:
-:imagesdir: roadmap/studyathome
+// :imagesdir: roadmap/studyathome
 
 [NOTE]
 =====
@@ -22,8 +22,8 @@
 |===
 | # | Epic | Users | Status | ???
 
-| 1 | AT-Lösungen suchen/durchstöbern | §B, §D, §E, §F, §G, §I, §H, §J | n.a. | -
-| 2 | AT-Lösungen _einfach_ ausprobieren | §B, §D, §E, §F, §G, §I, §H, §J | n.a. | -
+| 1 | Search/Browse/Filter AT solutions | §B, §D, §E, §F, §G, §I, §H, §J | n.a. | -
+| 2 | Easily try out AT solutions | §B, §D, §E, §F, §G, §I, §H, §J | n.a. | -
 |===
 
 == End User
@@ -45,18 +45,25 @@ a| image::images/personas/end_user/person_w_disabilities/portrait.jpg[width={por
 |===
 | image::images/personas/end_user/relatives/portrait.jpg[width={portrait_width}]
 .2+|
-. AT-Lösungen suchen/durchstöbern können
-. AT-Lösungen einfach ausprobieren können
-. AT-Lösungen einfach installieren können
-. AT-Lösungen einfach konfigurieren können
-. vorgefertigte Konfigurationen (z.B. AAC-Konfiguration) verwenden können
-. Produktvorschläge einbringen, Anforderungen aus der Praxis weitergeben
-. Fragen zu Installation/Konfiguration stellen/kommentieren können
-. "Success Stories" & Use Cases sehen
-. Lösungen (komm./open source) vergleichen. VT/NT.
-. AT-Lösungen (nach Art d. Behinderung, Aufwand, Komplx.) filtern können
-. Schritt-für-Schritt-Anleitungen für jedes Plugin/"Gerät"
-. Kaufempfehlungen für kompatible "Geräte"
+.[green]#AT solutions#
+. *Search*/*Browse*/*Filter* AT solutions
+. Easily *try out* AT solutions
+. Easily *install* AT solutions
+. Easily *configure* AT solutions
+. *Compare* AT solutions with commericial products
+. Read *step-by-step* installation guides
+. Buy *recommendations* for compatible products
+
+.[blue]#Experience#
+. Contribute suggestions for products and requirements from (practical) experience
+
+.[red]#Configuration#
+. *Ask*, *reply* and *comment* questions about installation and configuration
+. Use *pre-built* configuration (e.g. AAC configuration)
+
+.[yellow]#Community#
+. Read about *success stories* of other users
+. See *use cases* for different solutions
 
 | {copyright_pexel}
 |===
@@ -81,10 +88,10 @@ a| image::images/personas/end_user/person_w_disabilities/portrait.jpg[width={por
 | image::images/personas/developer/developer/portrait.jpg[width={portrait_width}]
 .2+|
 . einfach Grundbegriffe zum Thema Behinderung/AT-Lösungen finden
-. AT-Lösungen suchen/durchstöbern können
-. AT-Lösungen einfach ausprobieren können
-. AT-Lösungen einfach installieren können
-. AT-Lösungen einfach konfigurieren können
+. Search/Browse/Filter AT solutions
+. Easily try out AT solutions
+. Easily install AT solutions
+. Easily configure AT solutions
 . AT-Lösungen anpassen/umprogrammieren können
 . neue AT-Lösungen bereitstellen/teilen können
 . technische Details/Dokumentation zur Umsetzung finden
@@ -105,10 +112,10 @@ a| image::images/personas/end_user/person_w_disabilities/portrait.jpg[width={por
 | image::images/personas/developer/student/portrait.jpg[width={portrait_width}]
 .2+|
 . einfach Grundbegriffe zum Thema Behinderung/AT-Lösungen finden
-. AT-Lösungen suchen/durchstöbern können
-. AT-Lösungen einfach ausprobieren können
-. AT-Lösungen einfach installieren können
-. AT-Lösungen einfach konfigurieren können
+. Search/Browse/Filter AT solutions
+. Easily try out AT solutions
+. Easily install AT solutions
+. Easily configure AT solutions
 . AT-Lösungen anpassen/umprogrammieren können
 . neue AT-Lösungen bereitstellen/teilen können
 . technische Details/Dokumentation zur Umsetzung finden
@@ -129,10 +136,10 @@ a| image::images/personas/end_user/person_w_disabilities/portrait.jpg[width={por
 | image::images/personas/developer/student_bsa/portrait.jpg[width={portrait_width}]
 .2+|
 . einfach Grundbegriffe zum Thema Behinderung/AT-Lösungen finden
-. AT-Lösungen suchen/durchstöbern können
-. AT-Lösungen einfach ausprobieren können
-. AT-Lösungen einfach installieren können
-. AT-Lösungen einfach konfigurieren können
+. Search/Browse/Filter AT solutions
+. Easily try out AT solutions
+. Easily install AT solutions
+. Easily configure AT solutions
 . AT-Lösungen anpassen/umprogrammieren können
 . neue AT-Lösungen bereitstellen/teilen können
 . technische Details/Dokumentation zur Umsetzung finden
@@ -156,10 +163,10 @@ a| image::images/personas/end_user/person_w_disabilities/portrait.jpg[width={por
 | image::images/personas/promoter/therapist/portrait.jpg[width={portrait_width}]
 .2+|
 . einen Überblick über bestehende Möglichkeiten bekommen können
-. AT-Lösungen suchen/durchstöbern können
+. Search/Browse/Filter AT solutions
 . AT-Lösungen teilen/empfehlen (für KlientInnen) können
-. Produktvorschläge einbringen, Anforderungen aus der Praxis weitergeben
-. Fragen zu Installation/Konfiguration stellen/kommentieren können
+. Contribute suggestions for products and requirements from (practical) experience
+. Ask, reply and comment questions about installation and configuration
 . AT-Lösungen (nach Art d. Behinderung, Aufwand, Komplx.) filtern können
 . Schritt-für-Schritt-Anleitungen für jedes Plugin/"Gerät"
 
@@ -172,16 +179,16 @@ a| image::images/personas/end_user/person_w_disabilities/portrait.jpg[width={por
 |===
 | image::images/personas/promoter/consultant/portrait.jpg[width={portrait_width}]
 .2+| 
-. AT-Lösungen suchen/durchstöbern können
+. Search/Browse/Filter AT solutions
 . AT-Lösungen teilen/empfehlen (für KlientInnen) können
-. AT-Lösungen einfach ausprobieren können
-. AT-Lösungen einfach installieren können
-. AT-Lösungen einfach konfigurieren können
+. Easily try out AT solutions
+. Easily install AT solutions
+. Easily configure AT solutions
 . die Konfiguration von AT-Lösungen sichern und wiederherstellen können
-. vorgefertigte Konfigurationen (z.B. AAC-Konfiguration) verwenden können
+. Use pre-built configuration (e.g. AAC configuration)
 . selber erstellte Konfigurationen (z.B. AAC-Konfiguration) mit anderen teilen können
-. Produktvorschläge einbringen, Anforderungen aus der Praxis weitergeben
-. Fragen zu Installation/Konfiguration stellen/kommentieren können
+. Contribute suggestions for products and requirements from (practical) experience
+. Ask, reply and comment questions about installation and configuration
 . Kunden/Interessenten "Success Stories" zeigen
 . Kunden/Interessenten Use Cases zeigen
 . Lösungen (komm./open source) vergleichen. VT/NT.
@@ -198,7 +205,7 @@ a| image::images/personas/end_user/person_w_disabilities/portrait.jpg[width={por
 | image::images/personas/promoter/teacher/portrait.jpg[width={portrait_width}]
 .2+|
 . einen Überblick über bestehende Möglichkeiten bekommen können
-. AT-Lösungen suchen/durchstöbern können
+. Search/Browse/Filter AT solutions
 . AT-Lösungen teilen/empfehlen (für KlientInnen) können
 . AT-Lösungen (nach Art d. Behinderung, Aufwand, Komplx.) filtern können
 . Schritt-für-Schritt-Anleitungen für jedes Plugin/"Gerät"
@@ -213,11 +220,11 @@ a| image::images/personas/end_user/person_w_disabilities/portrait.jpg[width={por
 | image::images/personas/promoter/teacher_mint/portrait.jpg[width={portrait_width}]
 .2+|
 . einfach Grundbegriffe zum Thema Behinderung/AT-Lösungen finden
-. AT-Lösungen suchen/durchstöbern können
+. Search/Browse/Filter AT solutions
 . AT-Lösungen teilen/empfehlen (für KlientInnen) können
-. AT-Lösungen einfach ausprobieren können
-. AT-Lösungen einfach installieren können
-. AT-Lösungen einfach konfigurieren können
+. Easily try out AT solutions
+. Easily install AT solutions
+. Easily configure AT solutions
 . AT-Lösungen anpassen/umprogrammieren können
 . neue AT-Lösungen bereitstellen/teilen können
 . technische Details/Dokumentation zur Umsetzung finden
