@@ -34,7 +34,16 @@
 |===
 a| image::images/personas/end_user/person_w_disabilities/portrait.jpg[width={portrait_width}]
 .2+| 
-. empty
+. *Search*/*Browse*/*Filter* AT solutions
+. Easily *try out* AT solutions
+. Easily *install* AT solutions (without need for dependencies)
+. Easily *configure* AT solutions
+. *Compare* AT solutions with commericial products
+. Read *step-by-step* installation guides
+. Share AT solution with others
+. Easily reuse AT solution of other users
+. Contribute suggestions for products and requirements from (practical) experience
+. Ask, reply and comment questions about installation and configuration
 
 | {copyright_shutterstock}
 |===
