@@ -30,7 +30,7 @@ NOTE: Under construction.
 
 == StudyATHome Internationally
 
-link:_SAHI_Personas[Personas] (users, link:_SAHI_Personas_alt[alt.]) identified for the developed applications are documented for all components collectively.
+link:Personas_(study)[Personas] (users, link:Personas_(alt-study)[alt.]) identified for the developed applications are documented for all components collectively.
 
 _Requirements_ derived for components developed during _StudyATHome Internationally_ can be found at the links below.
 
