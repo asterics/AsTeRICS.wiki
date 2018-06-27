@@ -74,6 +74,13 @@ a| image::images/personas/end_user/person_w_disabilities/portrait.jpg[width={por
 |===
 | image::images/personas/end_user/personal_assistant/portrait.jpg[width={portrait_width}]
 .2+| 
+. *Search*/*Browse*/*Filter* AT solutions
+. Easily *try out* AT solutions
+. Easily *install* AT solutions (without need for dependencies)
+. Easily *configure* AT solutions
+. Read *step-by-step* installation guides
+. Share AT solution with others
+. Easily reuse AT solution of other users
 
 | {copyright_pexel}
 |===
