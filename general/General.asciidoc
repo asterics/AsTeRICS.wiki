@@ -3,7 +3,7 @@
 
 == License
 
-AsTeRICS is partially licenced under the MIT License or the GNU General Public License version 3.
+AsTeRICS is dual licenced under the MIT License and the GNU General Public License version 3 with CLASSPATH Exception.
 Read more link:Licensing[here].
 
 == Release
