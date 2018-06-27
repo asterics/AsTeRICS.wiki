@@ -29,18 +29,6 @@
 * multi layer grouping (hierarchy of groups)
 * labelling of sub-sections of the design (documentation of functionality)
 
-== AsTeRICS
-
-NOTE: Under construction.
-
-== Asterics Academy
-
-NOTE: Under construction.
-
-== Prosperity4All
-
-NOTE: Under construction.
-
 == ToRaDeS
 
 NOTE: Under construction.
