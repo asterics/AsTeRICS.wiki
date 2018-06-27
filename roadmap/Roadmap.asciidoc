@@ -38,7 +38,5 @@ _Requirements_ derived for components developed during _StudyATHome Internationa
 * link:AsTeRICS_Web_(study)[AsTeRICS Web]
 * link:WebACS_(study)[WebACS]
 * link:Eclipse_Che_(study)[Eclipse Che]
-* link:Project_Teams_(study)[Project Teams]
-* link:eLearning[eLearning]
 
 To contribute to the _discussion_ use the link at the respective component requirement overview.
