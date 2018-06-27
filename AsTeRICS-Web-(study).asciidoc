@@ -74,7 +74,6 @@ a| image::images/personas/end_user/person_w_disabilities/portrait.jpg[width={por
 |===
 | image::images/personas/end_user/personal_assistant/portrait.jpg[width={portrait_width}]
 .2+| 
-. empty
 
 | {copyright_pexel}
 |===
@@ -184,6 +183,10 @@ a| image::images/personas/end_user/person_w_disabilities/portrait.jpg[width={por
 . Easily try out AT solutions
 . Easily install AT solutions
 . Easily configure AT solutions
+. Share AT solution with others
+. Synchronize AT solution with several devices (e.g. development device, end user device)
+. Easily reuse AT solution of other users
+. Easily recover AT solution
 . die Konfiguration von AT-Lösungen sichern und wiederherstellen können
 . Use pre-built configuration (e.g. AAC configuration)
 . selber erstellte Konfigurationen (z.B. AAC-Konfiguration) mit anderen teilen können
