@@ -4,267 +4,746 @@
 :copyright_pexel: Image Source: 2018 &copy;, Pexels GmbH
 :copyright_shutterstock: Image Source: 2018 &copy;, Shutterstock
 :note-caption: :warning:
-:imagesdir: roadmap/studyathome
+// :imagesdir: roadmap/studyathome
+
+:A: pass:[<font color="00659C">§&nbsp;A</font>]
+:B: pass:[<font color="00659C">§&nbsp;B</font>]
+:C: pass:[<font color="00659C">§&nbsp;C</font>]
+:D: pass:[<font color="71787D">§&nbsp;D</font>]
+:E: pass:[<font color="71787D">§&nbsp;E</font>]
+:F: pass:[<font color="71787D">§&nbsp;F</font>]
+:G: pass:[<font color="8CB110">§&nbsp;G</font>]
+:H: pass:[<font color="8CB110">§&nbsp;H</font>]
+:I: pass:[<font color="8CB110">§&nbsp;I</font>]
+:J: pass:[<font color="8CB110">§&nbsp;J</font>]
+
+
+:UserGroupEndUser: pass:[<font color="00659C">End User</font>]
+:UserA: pass:[<font color="00659C">§&nbsp;A Person with Disabilities: Harry (MD)</font>]
+:UserB: pass:[<font color="00659C">§&nbsp;B Relatives: Max Power</font>]
+:UserC: pass:[<font color="00659C">§&nbsp;C Personal Assistant (PA): Pete Sahat</font>]
+:UserGroupDeveloper: pass:[<font color="71787D">Developer</font>]
+:UserD: pass:[<font color="71787D">§&nbsp;D Developer: Daniela Düsentrieb</font>]
+:UserE: pass:[<font color="71787D">§&nbsp;E Student: Hans-Peter Baxter</font>]
+:UserF: pass:[<font color="71787D">§&nbsp;F Student (BSA): Silvia Pedersoli</font>]
+:UserGroupPromoter: pass:[<font color="8CB110">Promoter</font>]
+:UserG: pass:[<font color="8CB110">§&nbsp;G Therapist: Kim Spielberg</font>]
+:UserH: pass:[<font color="8CB110">§&nbsp;H Consultant: Al Borland</font>]
+:UserI: pass:[<font color="8CB110">§&nbsp;I Teacher: Sarah Zadeh</font>]
+:UserJ: pass:[<font color="8CB110">§&nbsp;J Teacher (MINT): Felix Höllenkonverter</font>]
+
 
 [NOTE]
 =====
 .TODO
-. Translate into english
-. Create epics for §A and §C
-. Summarize epics
+. Create glossary.
+. Review all epic entries with either *high or low* numbers of *user*.
+. Identify dependencies: e.g. all `Presentation` epics depend (partially) on epic `*Try out* AT solution`.
 . Prioritize epics/user stories
 . Create first user stories
 =====
 
+====
+Note: 
+
+* Where can a user/developer/promoter get information about legal issues?
+* No difference in epics so far in user group `Developer`.
+* Simple *spreadsheet* (e.g. LibreOffice Calc) might be more practicable for this very purpose.
+
+====
+
+[glossary]
+== Glossary
+
+[horizontal]
+AT solution:: description
+Configuration:: description
+AAC-Configuration:: description
+
+
 == Epic Summary
 
-[width=99%,cols="1,8,8,4,4"]
-|===
-| # | Epic | Users | Status | ???
-
-. *Filter* AT solutions based on various aspects (cost, effort, disability, ...) | §B, §D, §E, §F, §G, §I, §H, §J | n.a. | -
-| 2 | Easily try out AT solutions | §B, §D, §E, §F, §G, §I, §H, §J | n.a. | -
+====
+[width="99%",cols="1,1"]
 |===
 
-== End User
+a|
+.Priorities
+. low
+. medium
+. high
+a|
+.States
+. identified
+. reviewed
+. in progress
+. open
+. closed
 
-=== §&nbsp;A Person w. Disabilities: Harry (MD)
+|===
+====
+
+.Navigation
+[width=99%,cols="1,1,8,8,4"]
+|===
+| # | Priority | Epic | Users |  Status 
+
+| 1 | low,medium,high  
+| *Search* AT solutions 
+| {A}, {B}, {C}, {D}, {E}, {F}, {G}, {H}, {I}, {J}
+| identified
+
+| 2 | low,medium,high  
+| *Browse* AT solutions
+| {A}, {B}, {C}, {D}, {E}, {F}, {G}, {H}, {I}, {J}
+| identified
+
+| 3 | low,medium,high  
+| *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
+| {A}, {B}, {C}, {D}, {E}, {F}, {G}, {H}, {I}, {J}
+| identified
+
+|===
+
+.Presentation
+[width=99%,cols="1,1,8,8,4"]
+|===
+| # | Priority | Epic | Users |  Status 
+
+| 1 | low,medium,high  
+| *Try out* AT solutions
+| {A}, {B}, {C}, {D}, {E}, {F}, {G}, {H}, {J}
+| identified
+
+| 2 | low,medium,high 
+| *Compare* AT solutions with commericial products
+| {A}, {B}, {H}
+| identified
+
+| 3 | low,medium,high 
+| *Compare* commercial and open source products
+| {B}, {H}
+| identified
+
+| 4 | low,medium,high 
+| Read about *success stories* of other users
+| {B}
+| identified
+
+| 5 | low,medium,high 
+| *Show* success stories to others
+| {H}
+| identified
+
+| 6 | low,medium,high 
+| *Show* (possible) use cases to others
+| {H}
+| identified
+
+| 7 | low,medium,high 
+| Outline (overview) of *existing possibilities*
+| {G}, {I}
+| identified
+
+|===
+
+.Information
+[width=99%,cols="1,1,8,8,4"]
+|===
+| # | Priority | Epic | Users |  Status 
+
+| 1 | low,medium,high
+| Buy *recommendations* for compatible products
+| {B}
+| identified
+
+| 2 | low,medium,high 
+| See *use cases* for different solutions
+| {B}
+| identified
+
+| 3 | low,medium,high 
+| *Find* information about disabilities
+| {D}, {E}, {F}, {G}, {H}, {J}
+| identified
+
+| 4 | low,medium,high 
+| *Find* information about basic concepts of AT solutions
+| {D}, {E}, {F}, {G}, {H}, {J}
+| identified
+
+| 5 | low,medium,high 
+| *Search* documentation of implementations
+| {D}, {E}, {F}, {G}, {H}, {J}
+| identified
+
+|===
+
+.Installation, Configuration & Operation
+[width=99%,cols="1,1,8,8,4"]
+|===
+| # | Priority | Epic | Users |  Status 
+
+| 1 | low,medium,high
+| *Install* AT solutions
+| {A}, {B}, {C}, {D}, {E}, {F}, {G}, {H}, {J}
+| identified
+
+| 2 | low,medium,high 
+| *Configure* AT solutions
+| {A}, {B}, {C}, {D}, {E}, {F}, {G}, {H}, {J}
+| identified
+
+| 3 | low,medium,high 
+| *Customize* AT solutions
+| {D}, {E}, {F}, {J}
+| identified
+
+| 4 | low,medium,high 
+| *Ask*, *reply* and *comment* questions about installation and configuration
+| {A}, {B}, {G}, {H}, {J}
+| identified
+
+| 5 | low,medium,high 
+| Read *step-by-step* installation guides
+| {A}, {B}, {C}, {H}
+| identified
+
+| 6 | low,medium,high 
+| *Share* own configuration (e.g. AAC configuration)
+| {H}, {J}
+| identified
+
+| 7 | low,medium,high 
+| Use *pre-built* configuration (e.g. AAC configuration)
+| {B}, {H}, {J}
+| identified
+
+| 8 | low,medium,high 
+| *Save* and *reuse* configuration of AT solutions
+| {H}, {J}
+| identified
+
+| 9 | low,medium,high 
+| *Synchronize* AT solution with *several devices* (e.g. development device, end user device)
+| {H}
+| identified
+
+| 10 | low,medium,high 
+| *Recover* AT solution
+| {H}
+| identified
+
+|===
+
+.Collaboration
+[width=99%,cols="1,1,8,8,4"]
+|===
+| # | Priority | Epic | Users |  Status 
+
+| 1 | low,medium,high
+| *Share* new AT solutions
+| {A}, {C}, {D}, {E}, {F}, {G}, {H}, {I}, {J}
+| identified
+
+| 2 | low,medium,high 
+| *Reuse* new AT solutions
+| {A}, {C}, {H}
+| identified
+
+| 3 | low,medium,high 
+| Contribute *product suggestions*
+| {A}, {B}, {G}, {H}
+| identified
+
+| 4 | low,medium,high 
+| Contribute *requirements*
+| {A}, {G}, {H}
+| identified
+
+| 5 | low,medium,high 
+| *Ask* questions about technical topics
+| {D}, {E}, {F}, {J}
+| identified
+
+|===
+
+.Extension & Instruction
+[width=99%,cols="1,1,8,8,4"]
+|===
+| # | Priority | Epic | Users |  Status 
+
+| 1 | low,medium,high
+| *Reprogram* AT solutions
+| {D}, {E}, {F}, {J}
+| identified
+
+| 2 | low,medium,high 
+| Create new AsTeRICS *plugins*
+| {D}, {E}, {F}, {J}
+| identified
+
+| 3 | low,medium,high 
+| Share new AsTeRICS *models*
+| {D}, {E}, {F}, {G}, {J}
+| identified
+
+| 4 | low,medium,high 
+| Read (coding) guidelines on *plugins*
+| {D}, {E}, {F}, {J}
+| identified
+
+| 5 | low,medium,high 
+| Read (coding) guidelines on *models*
+| {D}, {E}, {F}, {J}
+| identified
+
+| 6 | low,medium,high 
+| Read detailed documentation for each *plugin* and *device*
+| {D}, {E}, {F}, {G}, {H}, {I}, {J}
+| identified
+
+|===
+
+
+
+
+<<<
+
+== {UserGroupEndUser}
+
+=== {UserA}
 
 [cols="1a,4a"]
 |===
 a| image::images/personas/end_user/person_w_disabilities/portrait.jpg[width={portrait_width}]
-.2+| 
-. *Search*/*Browse*/*Filter* AT solutions
-. Easily *try out* AT solutions
-. Easily *install* AT solutions (without need for dependencies)
-. Easily *configure* AT solutions
-. *Compare* AT solutions with commericial products
-. Read *step-by-step* installation guides
-. Share AT solution with others
-. Easily reuse AT solution of other users
-. Contribute suggestions for products and requirements from (practical) experience
-. *Ask*, *reply* and *comment* questions about installation and configuration
+.2+|
+
+. *Navigation*
+.. *Search* AT solutions
+.. *Browse* AT solutions
+.. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
+
+. *Presentation*
+.. *Try out* AT solutions
+.. *Compare* AT solutions with commericial products
+
+. *Information*
+.. empty
+
+. *Installation, Configuration & Operation*
+.. *Install* AT solutions
+.. *Configure* AT solutions
+.. *Ask*, *reply* and *comment* questions about installation and configuration
+.. Read *step-by-step* installation guides
+
+. *Collaboration*
+.. *Share* new AT solutions
+.. *Reuse* new AT solutions
+.. Contribute *product suggestions*
+.. Contribute *requirements*
+
+. *Extension & Instruction*
+.. empty
 
 | {copyright_shutterstock}
 |===
 
-=== §&nbsp;B Relatives: Max Power
+<<<
+
+=== {UserB}
 
 [cols="1a,4a"]
 |===
 | image::images/personas/end_user/relatives/portrait.jpg[width={portrait_width}]
 .2+|
-// .[green]#AT solutions#
-. *Search*/*Browse*/*Filter* AT solutions
-. Easily *try out* AT solutions
-. Easily *install* AT solutions
-. Easily *configure* AT solutions
-. *Compare* AT solutions with commericial products
-. Read *step-by-step* installation guides
-. Buy *recommendations* for compatible products
 
-// .[blue]#Experience#
-. Contribute suggestions for products and requirements from (practical) experience
+. *Navigation*
+.. *Search* AT solutions
+.. *Browse* AT solutions
+.. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
 
-// .[red]#Configuration#
-. *Ask*, *reply* and *comment* questions about installation and configuration
-. Use *pre-built* configuration (e.g. AAC configuration)
+. *Presentation*
+.. *Try out* AT solutions
+.. *Compare* AT solutions with commericial products
+.. *Compare* commercial and open source products
+.. Read about *success stories* of other users
 
-// .[yellow]#Community#
-. Read about *success stories* of other users
-. See *use cases* for different solutions
+. *Information*
+.. Buy *recommendations* for compatible products
+.. See *use cases* for different solutions
+
+. *Installation, Configuration & Operation*
+.. *Install* AT solutions
+.. *Configure* AT solutions
+.. *Ask*, *reply* and *comment* questions about installation and configuration
+.. Read *step-by-step* installation guides
+.. Use *pre-built* configuration (e.g. AAC configuration)
+
+. *Collaboration*
+.. Contribute *product suggestions*
+
+. *Extension & Instruction*
+.. empty
 
 | {copyright_pexel}
 |===
 
-=== §&nbsp;C Personal Asssitant (PA): Pete Sahat
+<<<
+
+=== {UserC}
 
 [cols="1a,4a"]
 |===
 | image::images/personas/end_user/personal_assistant/portrait.jpg[width={portrait_width}]
-.2+| 
-. *Search*/*Browse*/*Filter* AT solutions
-. Easily *try out* AT solutions
-. Easily *install* AT solutions (without need for dependencies)
-. Easily *configure* AT solutions
-. Read *step-by-step* installation guides
-. Share AT solution with others
-. Easily reuse AT solution of other users
+.2+|
+
+. *Navigation*
+.. *Search* AT solutions
+.. *Browse* AT solutions
+.. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
+
+. *Presentation*
+.. *Try out* AT solutions
+
+. *Information*
+.. empty
+
+. *Installation, Configuration & Operation*
+.. *Install* AT solutions
+.. *Configure* AT solutions
+.. Read *step-by-step* installation guides
+
+. *Collaboration*
+.. *Share* new AT solution
+.. *Reuse* new AT solution
+
+. *Extension & Instruction*
+.. empty
+
 
 | {copyright_pexel}
 |===
 
-== Developer
+<<<
 
-=== §&nbsp;D Developer: Daniela Düsentrieb
+== {UserGroupDeveloper}
+
+=== {UserD}
 
 [cols="1a,4a"]
 |===
 | image::images/personas/developer/developer/portrait.jpg[width={portrait_width}]
 .2+|
-. Easily *find* information about disabilities
-. Easily *find* information about basic concepts of AT solutions
-. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
-. Easily *try out* AT solutions
-. Easily *install* AT solutions
-. Easily configure AT solutions
-. *Customize* AT solutions
-. *Reprogram* AT solutions
-. *Share* new AT solutions
-. *Search* documentation an implementations
-. *Ask* questions about technical topics
-. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
-. Create new AsTeRICS *plugins*
-. Share new AsTeRICS *models*
-. Read (coding) guidelines on *plugins*
-. Read (coding) guidelines on *models*
-. Read detailed documentation for each *plugin* and *device*
+
+. *Navigation*
+.. *Search* AT solutions
+.. *Browse* AT solutions
+.. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
+
+. *Presentation*
+.. *Try out* AT solutions
+
+. *Information*
+.. *Find* information about disabilities
+.. *Find* information about basic concepts of AT solutions
+.. *Search* documentation of implementations
+
+. *Installation, Configuration & Operation*
+.. *Install* AT solutions
+.. *Configure* AT solutions
+.. *Customize* AT solutions
+
+. *Collaboration*
+.. *Share* new AT solutions
+.. *Ask* questions about technical topics
+
+. *Extension & Instruction*
+.. *Reprogram* AT solutions
+.. Create new AsTeRICS *plugins*
+.. Share new AsTeRICS *models*
+.. Read (coding) guidelines on *plugins*
+.. Read (coding) guidelines on *models*
+.. Read detailed documentation for each *plugin* and *device*
 
 | {copyright_pexel}
 |===
 
-=== §&nbsp;E Student: Hans-Peter Baxter
+<<<
+
+=== {UserE}
 
 [cols="1a,4a"]
 |===
 | image::images/personas/developer/student/portrait.jpg[width={portrait_width}]
 .2+|
-. Easily *find* information about disabilities
-. Easily *find* information about basic concepts of AT solutions
-. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
-. Easily *try out* AT solutions
-. Easily *install* AT solutions
-. Easily configure AT solutions
-. *Customize* AT solutions
-. *Reprogram* AT solutions
-. *Share* new AT solutions
-. *Search* documentation an implementations
-. *Ask* questions about technical topics
-. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
-. Create new AsTeRICS *plugins*
-. Share new AsTeRICS *models*
-. Read (coding) guidelines on *plugins*
-. Read (coding) guidelines on *models*
-. Read detailed documentation for each *plugin* and *device*
+
+. *Navigation*
+.. *Search* AT solutions
+.. *Browse* AT solutions
+.. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
+
+. *Presentation*
+.. *Try out* AT solutions
+
+. *Information*
+.. *Find* information about disabilities
+.. *Find* information about basic concepts of AT solutions
+.. *Search* documentation of implementations
+
+. *Installation, Configuration & Operation*
+.. *Install* AT solutions
+.. *Configure* AT solutions
+.. *Customize* AT solutions
+
+. *Collaboration*
+.. *Share* new AT solutions
+.. *Ask* questions about technical topics
+
+. *Extension & Instruction*
+.. *Reprogram* AT solutions
+.. Create new AsTeRICS *plugins*
+.. Share new AsTeRICS *models*
+.. Read (coding) guidelines on *plugins*
+.. Read (coding) guidelines on *models*
+.. Read detailed documentation for each *plugin* and *device*
 
 | {copyright_pexel}
 |===
 
-=== §&nbsp;F Student (BSA): Silvia Pedersoli
+<<<
+
+=== {UserF}
 
 [cols="1a,4a"]
 |===
 | image::images/personas/developer/student_bsa/portrait.jpg[width={portrait_width}]
 .2+|
-. Easily *find* information about disabilities
-. Easily *find* information about basic concepts of AT solutions
-. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
-. Easily *try out* AT solutions
-. Easily *install* AT solutions
-. Easily configure AT solutions
-. *Customize* AT solutions
-. *Reprogram* AT solutions
-. *Share* new AT solutions
-. *Search* documentation an implementations
-. *Ask* questions about technical topics
-. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
-. Create new AsTeRICS *plugins*
-. Share new AsTeRICS *models*
-. Read (coding) guidelines on *plugins*
-. Read (coding) guidelines on *models*
-. Read detailed documentation for each *plugin* and *device*
+
+. *Navigation*
+.. *Search* AT solutions
+.. *Browse* AT solutions
+.. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
+
+. *Presentation*
+.. *Try out* AT solutions
+
+. *Information*
+.. *Find* information about disabilities
+.. *Find* information about basic concepts of AT solutions
+.. *Search* documentation of implementations
+
+. *Installation, Configuration & Operation*
+.. *Install* AT solutions
+.. *Configure* AT solutions
+.. *Customize* AT solutions
+
+. *Collaboration*
+.. *Share* new AT solutions
+.. *Ask* questions about technical topics
+
+. *Extension & Instruction*
+.. *Reprogram* AT solutions
+.. Create new AsTeRICS *plugins*
+.. Share new AsTeRICS *models*
+.. Read (coding) guidelines on *plugins*
+.. Read (coding) guidelines on *models*
+.. Read detailed documentation for each *plugin* and *device*
 
 | {copyright_pexel}
 |===
 
+<<<
 
-== Promoter
+== {UserGroupPromoter}
 
-=== §&nbsp;G Therapist: Kim Spielberg
+=== {UserG}
 
 [cols="1a,4a"]
 |===
 | image::images/personas/promoter/therapist/portrait.jpg[width={portrait_width}]
 .2+|
-. outline of *existing possibilities*
-. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
-. *Share* new AT solutions
-. Contribute suggestions for products and requirements from (practical) experience
-. *Ask*, *reply* and *comment* questions about installation and configuration
-. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
-. Read detailed documentation for each *plugin* and *device*
+
+. *Navigation*
+.. *Search* AT solutions
+.. *Browse* AT solutions
+.. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
+
+. *Presentation*
+.. *Try out* AT solutions
+.. Outline (overview) of *existing possibilities*
+
+. *Information*
+.. *Find* information about disabilities
+.. *Find* information about basic concepts of AT solutions
+.. *Search* documentation of implementations
+
+. *Installation, Configuration & Operation*
+.. *Install* AT solutions
+.. *Configure* AT solutions
+.. *Ask*, *reply* and *comment* questions about installation and configuration
+
++
+====
+Necessary?
+====
+
++
+. *Collaboration*
+.. Contribute *product suggestions*
+.. Contribute *requirement*
+.. *Share* new AT solutions
+
+. *Extension & Instruction*
+.. Share new AsTeRICS *models*
+.. Read detailed documentation for each *plugin* and *device*
 
 | {copyright_pexel}
 |===
 
-=== §&nbsp;I Consultant: Al Borland
+<<<
+
+=== {UserH}
 
 [cols="1a,4a"]
 |===
 | image::images/personas/promoter/consultant/portrait.jpg[width={portrait_width}]
-.2+| 
-. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
-. *Share* new AT solutions
-. Easily *try out* AT solutions
-. Easily *install* AT solutions
-. Easily configure AT solutions
-. Share AT solution with others
-. Synchronize AT solution with several devices (e.g. development device, end user device)
-. Easily reuse AT solution of other users
-. Easily recover AT solution
-* *Save* and *reuse* configuration of AT solutions
-. *Use* pre-built configuration (e.g. AAC configuration)
-. *Share* own configuration (e.g. AAC configuration)
-. Contribute suggestions for products and requirements from (practical) experience
-. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
-. Read detailed documentation for each *plugin* and *device*
-. *Ask*, *reply* and *comment* questions about installation and configuration
-. *Show* success stories to others
-. *Show* (possible) use cases to others
-. *Compare* commercial and open source products
+.2+|
+
+. *Navigation*
+.. *Search* AT solutions
+.. *Browse* AT solutions
+.. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
+
+. *Presentation*
+.. *Try out* AT solutions
+.. *Show* success stories to others
+.. *Show* (possible) use cases to others
+.. *Compare* AT solutions with commericial products
+.. *Compare* commercial and open source products
+
+. *Information*
+.. *Find* information about disabilities
+.. *Find* information about basic concepts of AT solutions
+.. *Search* documentation of implementations
+
+. *Installation, Configuration & Operation*
+.. *Install* AT solutions
+.. *Configure* AT solutions
+.. *Ask*, *reply* and *comment* questions about installation and configuration
+.. *Share* own configuration (e.g. AAC configuration)
+.. Use *pre-built* configuration (e.g. AAC configuration)
+.. *Save* and *reuse* configuration of AT solutions
+
++
+====
+Eventually too many details or further description necessary.
+====
+
++
+.. *Synchronize* AT solution with *several devices* (e.g. development device, end user device)
+.. *Recover* AT solution
+
++
+====
+Further description necessary.
+====
+
+. *Collaboration*
+.. *Share* new AT solutions
+.. *Reuse* new AT solution
+.. Contribute *product suggestions*
+.. Contribute *requirement*
+
+. *Extension & Instruction*
+.. Read detailed documentation for each *plugin* and *device*
+
 
 | {copyright_pexel}
 |===
 
-=== §&nbsp;H Teacher: Sarah Zadeh
+<<<
+
+=== {UserI}
 
 [cols="1a,4a"]
 |===
 | image::images/personas/promoter/teacher/portrait.jpg[width={portrait_width}]
 .2+|
-. outline of *existing possibilities*
-. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
-. *Share* new AT solutions
-. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
-. Read detailed documentation for each *plugin* and *device*
+
+. *Navigation*
+.. *Search* AT solutions
+.. *Browse* AT solutions
+.. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
+
+. *Presentation*
+.. Outline (overview) of *existing possibilities*
+
+. *Information*
+.. empty
+
+. *Installation, Configuration & Operation*
+.. empty
+
+. *Collaboration*
+.. *Share* new AT solutions
+
+. *Extension & Instruction*
+.. Read detailed documentation for each *plugin* and *device*
+
+
 
 | {copyright_pexel}
 |===
 
-=== §&nbsp;J Teacher (MINT): Felix Höllenkonverter
+<<<
+
+=== {UserJ}
 
 [cols="1a,4a"]
 |===
 | image::images/personas/promoter/teacher_mint/portrait.jpg[width={portrait_width}]
 .2+|
-. Easily *find* information about disabilities
-. Easily *find* information about basic concepts of AT solutions
-. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
-. *Share* new AT solutions
-. Easily *try out* AT solutions
-. Easily *install* AT solutions
-. Easily configure AT solutions
-. *Customize* AT solutions
-. *Reprogram* AT solutions
-. *Share* new AT solutions
-. *Search* documentation an implementations
-. *Ask* questions about technical topics
-. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
-. Create new AsTeRICS *plugins*
-. Share new AsTeRICS *models*
-. Read (coding) guidelines on *plugins*
-. Read (coding) guidelines on *models*
-. Read detailed documentation for each *plugin* and *device*
+
+. *Navigation*
+.. *Search* AT solutions
+.. *Browse* AT solutions
+.. *Filter* AT solutions based on various aspects (cost, effort, disability, ...)
+
+. *Presentation*
+.. *Try out* AT solutions
+
+. *Information*
+.. *Find* information about disabilities
+.. *Find* information about basic concepts of AT solutions
+.. *Search* documentation of implementations
+
+. *Installation, Configuration & Operation*
+.. *Install* AT solutions
+.. *Configure* AT solutions
+.. *Customize* AT solutions
+.. *Ask*, *reply* and *comment* questions about installation and configuration
+.. *Share* own configuration (e.g. AAC configuration)
+.. *Use* pre-built configuration (e.g. AAC configuration)
+.. *Save* and *reuse* configuration of AT solutions
+
+. *Collaboration*
+.. *Share* new AT solutions
+.. *Ask* questions about technical topics
+
+. *Extension & Instruction*
+.. *Reprogram* AT solutions
+.. Create new AsTeRICS *plugins*
+.. Share new AsTeRICS *models*
+.. Read (coding) guidelines on *plugins*
+.. Read (coding) guidelines on *models*
+.. Read detailed documentation for each *plugin* and *device*
+
+
+| {copyright_pexel}
+|===
+
+<<<
 
 == User Stories
 
