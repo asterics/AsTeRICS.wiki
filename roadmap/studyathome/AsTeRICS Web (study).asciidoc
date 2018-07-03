@@ -4,7 +4,7 @@
 :copyright_pexel: Image Source: 2018 &copy;, Pexels GmbH
 :copyright_shutterstock: Image Source: 2018 &copy;, Shutterstock
 :note-caption: :warning:
-// :imagesdir: roadmap/studyathome
+:imagesdir: roadmap/studyathome
 
 :A: pass:[<font color="00659C">§&nbsp;A</font>]
 :B: pass:[<font color="00659C">§&nbsp;B</font>]
