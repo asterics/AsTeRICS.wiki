@@ -590,9 +590,9 @@ Necessary?
 
 +
 . *Collaboration*
-.. Contribute *product suggestions*
-.. Contribute *requirement*
 .. *Share* new AT solutions
+.. Contribute *product suggestions*
+.. Contribute *requirements*
 
 . *Extension & Instruction*
 .. Share new AsTeRICS *models*
@@ -651,9 +651,9 @@ Further description necessary.
 
 . *Collaboration*
 .. *Share* new AT solutions
-.. *Reuse* new AT solution
+.. *Reuse* new AT solutions
 .. Contribute *product suggestions*
-.. Contribute *requirement*
+.. Contribute *requirements*
 
 . *Extension & Instruction*
 .. Read detailed documentation for each *plugin* and *device*
