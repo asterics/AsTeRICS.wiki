@@ -266,6 +266,11 @@ a|
 | {D}, {E}, {F}, {J}
 | identified
 
+| 6 | low,medium,high 
+| Contribute *documentation/contents*
+| {D}, {E}, {F}
+| identified
+
 |===
 
 .Extension & Instruction
