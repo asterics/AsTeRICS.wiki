@@ -33,24 +33,13 @@
 :UserJ: pass:[<font color="8CB110">§&nbsp;J Teacher (MINT): Felix Höllenkonverter</font>]
 
 
-[NOTE]
-=====
-.TODO
-. Create glossary.
-. Review all epic entries with either *high or low* numbers of *user*.
-. Identify dependencies: e.g. all `Presentation` epics depend (partially) on epic `*Try out* AT solution`.
-. Prioritize epics/user stories
-. Create first user stories
-=====
 
-====
-Note: 
+== Note
+**This page is just draft. The same content was put to a google spreadsheet (https://docs.google.com/spreadsheets/d/1mT0kXlh08EFVEBxETUXyPBepdjpfkELMKSqwkOz_psg/edit?usp=sharing) for easier management as well.**
 
-* Where can a user/developer/promoter get information about legal issues?
-* No difference in epics so far in user group `Developer`.
-* Simple *spreadsheet* (e.g. LibreOffice Calc) might be more practicable for this very purpose.
-
-====
+=== TODO
+* Move this page to the wiki of the respective repository https://github.com/asterics/asterics-web
+* Use project managament (kanban board) functionality there instead of a wiki page: https://github.com/asterics/asterics-web/projects
 
 [glossary]
 == Glossary
