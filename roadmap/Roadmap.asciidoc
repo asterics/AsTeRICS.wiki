@@ -39,6 +39,8 @@ _Requirements_ derived for components developed during _StudyATHome Internationa
 * link:WebACS_(study)[WebACS]
 * link:Eclipse_Che_(study)[Eclipse Che]
 
+
 To contribute to the _discussion_ use the link at the respective component requirement overview.
 
 == test modification online ==
+* link:AsTeRICS_newpagetest_(study)[AsTeRICS New page test]
