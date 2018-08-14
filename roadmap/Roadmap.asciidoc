@@ -30,14 +30,18 @@ NOTE: Under construction.
 
 == StudyATHome Internationally
 
-link:Personas_(study)[Personas] (users, link:Personas_(alt-study)[alt.]) identified for the developed applications are documented for all components collectively.
+link:https://github.com/asterics/asterics-web/wiki/Personas[Personas] identified for the developed applications are documented for all components collectively.
 
 _Requirements_ derived for components developed during _StudyATHome Internationally_ can be found at the links below.
 
 .StudyATHome Internationally Components
-* link:AsTeRICS_Web_(study)[AsTeRICS Web]
-* link:WebACS_(study)[WebACS]
-* link:Eclipse_Che_(study)[Eclipse Che]
+* link:https://github.com/asterics/asterics-web/wiki/Epics[AsTeRICS Web]
+//* link:WebACS_(study)[WebACS]
+* link:#[WebACS]
+//* link:Eclipse_Che_(study)[Eclipse Che]
+* link:#[Eclipse Che]
+//* link:#[eLearning_(study)]
+//* link:#[Project_Teams_(study)]
 
 
 To contribute to the _discussion_ use the link at the respective component requirement overview.
