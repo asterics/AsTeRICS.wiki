@@ -37,9 +37,9 @@ _Requirements_ derived for components developed during _StudyATHome Internationa
 .StudyATHome Internationally Components
 * link:https://github.com/asterics/asterics-web/wiki/Epics[AsTeRICS Web]
 //* link:WebACS_(study)[WebACS]
-* link:#[WebACS]
+// * link:#[WebACS]
 //* link:Eclipse_Che_(study)[Eclipse Che]
-* link:#[Eclipse Che]
+// * link:#[Eclipse Che]
 //* link:#[eLearning_(study)]
 //* link:#[Project_Teams_(study)]
 
